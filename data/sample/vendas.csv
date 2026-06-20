@@ -1,0 +1,601 @@
+data,produto,cliente,quantidade,valor_total
+2025-06-01,Café Gourmet,Mercado Central,129,9117.23
+2025-06-02,Descafeinado,Mercado Central,63,2284.43
+2025-06-02,Café Moído,Mercado Central,168,5934.65
+2025-06-03,Descafeinado,Cafeteria Aroma,199,8019.98
+2025-06-04,Cápsula Espresso,Mercado Central,53,1912.27
+2025-06-07,Cápsula Espresso,Cafeteria Aroma,139,6052.22
+2025-06-10,Descafeinado,Padaria Real,148,5290.65
+2025-06-11,Café Gourmet,Padaria Real,199,11603.24
+2025-06-11,Café Gourmet,Atacadão,171,11645.14
+2025-06-12,Café Moído,Padaria Real,168,5772.17
+2025-06-12,Café Torrado,Rede Bom Preço,184,5552.3
+2025-06-13,Cápsula Espresso,Atacadão,129,5533.0
+2025-06-14,Café Moído,Cafeteria Aroma,33,1181.12
+2025-06-14,Café Moído,Rede Bom Preço,166,5345.26
+2025-06-15,Café Gourmet,Cafeteria Aroma,184,10606.43
+2025-06-16,Café Moído,Mercado Central,28,908.82
+2025-06-16,Descafeinado,Mercado Central,13,462.19
+2025-06-16,Cápsula Espresso,Rede Bom Preço,19,875.8
+2025-06-17,Café Moído,Cafeteria Aroma,54,1579.97
+2025-06-18,Café Gourmet,Rede Bom Preço,32,1520.29
+2025-06-18,Cápsula Espresso,Mercado Central,88,3962.86
+2025-06-19,Café Gourmet,Mercado Central,155,8420.48
+2025-06-20,Cápsula Espresso,Rede Bom Preço,107,4999.55
+2025-06-20,Café Gourmet,Padaria Real,93,4565.58
+2025-06-20,Café Torrado,Cafeteria Aroma,99,2522.58
+2025-06-22,Café Gourmet,Atacadão,148,9180.99
+2025-06-23,Cápsula Espresso,Rede Bom Preço,119,4914.27
+2025-06-23,Descafeinado,Rede Bom Preço,84,3365.21
+2025-06-23,Cápsula Espresso,Atacadão,52,1990.63
+2025-06-23,Cápsula Espresso,Mercado Central,78,3074.35
+2025-06-24,Café Gourmet,Padaria Real,14,846.04
+2025-06-24,Café Gourmet,Cafeteria Aroma,116,6153.08
+2025-06-25,Café Torrado,Cafeteria Aroma,139,4268.28
+2025-06-26,Café Gourmet,Atacadão,80,3959.38
+2025-06-26,Cápsula Espresso,Padaria Real,163,6065.49
+2025-06-26,Café Torrado,Rede Bom Preço,76,2154.05
+2025-06-27,Café Torrado,Mercado Central,184,4932.09
+2025-06-27,Café Torrado,Atacadão,111,3113.22
+2025-06-27,Cápsula Espresso,Atacadão,75,3856.03
+2025-06-30,Café Gourmet,Cafeteria Aroma,70,4386.46
+2025-06-30,Café Moído,Mercado Central,44,1000.34
+2025-06-30,Café Torrado,Atacadão,182,4399.22
+2025-07-01,Café Moído,Cafeteria Aroma,189,5940.99
+2025-07-02,Café Moído,Padaria Real,81,2669.38
+2025-07-03,Descafeinado,Padaria Real,37,1305.32
+2025-07-03,Café Torrado,Mercado Central,90,2211.24
+2025-07-05,Café Moído,Padaria Real,168,5081.52
+2025-07-05,Descafeinado,Mercado Central,59,2124.76
+2025-07-06,Café Torrado,Atacadão,98,2776.61
+2025-07-06,Café Torrado,Padaria Real,158,4288.18
+2025-07-07,Café Gourmet,Mercado Central,94,5184.82
+2025-07-07,Cápsula Espresso,Rede Bom Preço,70,2912.77
+2025-07-08,Cápsula Espresso,Rede Bom Preço,84,3419.57
+2025-07-08,Cápsula Espresso,Atacadão,146,7884.96
+2025-07-08,Descafeinado,Padaria Real,69,2564.16
+2025-07-09,Café Torrado,Rede Bom Preço,170,4115.81
+2025-07-10,Café Gourmet,Cafeteria Aroma,133,6871.1
+2025-07-10,Café Moído,Rede Bom Preço,193,7176.98
+2025-07-10,Café Moído,Padaria Real,111,2791.75
+2025-07-10,Café Gourmet,Mercado Central,91,4197.71
+2025-07-10,Café Gourmet,Padaria Real,192,10423.14
+2025-07-11,Café Moído,Padaria Real,21,719.36
+2025-07-11,Cápsula Espresso,Rede Bom Preço,101,5406.29
+2025-07-13,Cápsula Espresso,Cafeteria Aroma,44,2325.48
+2025-07-14,Descafeinado,Padaria Real,20,774.77
+2025-07-14,Café Gourmet,Mercado Central,187,9714.92
+2025-07-14,Descafeinado,Rede Bom Preço,104,3772.31
+2025-07-15,Descafeinado,Cafeteria Aroma,29,998.67
+2025-07-15,Café Gourmet,Atacadão,61,4200.92
+2025-07-15,Café Gourmet,Mercado Central,85,4249.15
+2025-07-17,Café Torrado,Cafeteria Aroma,167,3782.25
+2025-07-17,Descafeinado,Mercado Central,191,5479.93
+2025-07-19,Café Moído,Atacadão,43,1381.72
+2025-07-19,Café Torrado,Rede Bom Preço,107,3217.76
+2025-07-19,Cápsula Espresso,Atacadão,28,1428.28
+2025-07-19,Descafeinado,Mercado Central,177,6726.31
+2025-07-19,Café Torrado,Padaria Real,27,843.91
+2025-07-19,Café Moído,Mercado Central,93,3280.01
+2025-07-19,Café Moído,Atacadão,191,6438.18
+2025-07-20,Descafeinado,Mercado Central,128,4543.37
+2025-07-21,Cápsula Espresso,Rede Bom Preço,166,6433.45
+2025-07-21,Cápsula Espresso,Cafeteria Aroma,91,4290.1
+2025-07-22,Café Moído,Atacadão,5,155.76
+2025-07-22,Cápsula Espresso,Padaria Real,161,8645.55
+2025-07-24,Café Torrado,Mercado Central,22,708.03
+2025-07-25,Descafeinado,Atacadão,186,4687.2
+2025-07-27,Café Torrado,Atacadão,151,4722.11
+2025-07-27,Café Gourmet,Padaria Real,33,2069.59
+2025-07-27,Café Gourmet,Rede Bom Preço,162,8827.78
+2025-07-28,Café Gourmet,Cafeteria Aroma,138,7858.92
+2025-07-29,Café Torrado,Atacadão,65,2035.37
+2025-07-30,Café Moído,Mercado Central,172,5281.53
+2025-07-30,Cápsula Espresso,Padaria Real,119,5670.37
+2025-07-30,Café Torrado,Atacadão,125,4024.14
+2025-08-01,Café Torrado,Padaria Real,68,1659.04
+2025-08-01,Café Gourmet,Padaria Real,32,1810.99
+2025-08-01,Cápsula Espresso,Atacadão,52,2357.39
+2025-08-02,Café Moído,Atacadão,196,6481.88
+2025-08-03,Café Torrado,Atacadão,78,2655.11
+2025-08-04,Descafeinado,Cafeteria Aroma,61,2038.92
+2025-08-04,Café Gourmet,Atacadão,116,6376.47
+2025-08-05,Descafeinado,Rede Bom Preço,86,3287.49
+2025-08-05,Café Moído,Mercado Central,73,2720.19
+2025-08-06,Café Torrado,Cafeteria Aroma,132,3234.48
+2025-08-06,Café Moído,Mercado Central,64,2010.83
+2025-08-08,Café Torrado,Mercado Central,11,331.54
+2025-08-08,Cápsula Espresso,Mercado Central,154,5319.33
+2025-08-09,Cápsula Espresso,Mercado Central,89,4638.92
+2025-08-10,Café Moído,Padaria Real,120,3583.0
+2025-08-10,Descafeinado,Atacadão,184,7764.89
+2025-08-11,Café Moído,Padaria Real,131,5005.35
+2025-08-11,Cápsula Espresso,Padaria Real,15,524.19
+2025-08-11,Café Gourmet,Atacadão,40,1624.0
+2025-08-11,Café Torrado,Rede Bom Preço,119,3069.68
+2025-08-13,Café Gourmet,Rede Bom Preço,22,1436.65
+2025-08-13,Cápsula Espresso,Padaria Real,17,897.4
+2025-08-13,Café Moído,Cafeteria Aroma,9,269.23
+2025-08-14,Cápsula Espresso,Padaria Real,165,6775.21
+2025-08-14,Café Gourmet,Padaria Real,190,11963.96
+2025-08-14,Cápsula Espresso,Rede Bom Preço,142,5657.87
+2025-08-15,Café Gourmet,Padaria Real,38,2199.35
+2025-08-15,Café Gourmet,Padaria Real,196,11252.25
+2025-08-15,Descafeinado,Padaria Real,54,2188.79
+2025-08-15,Descafeinado,Padaria Real,53,1595.53
+2025-08-15,Café Torrado,Mercado Central,125,3453.91
+2025-08-16,Cápsula Espresso,Padaria Real,107,4097.51
+2025-08-17,Café Moído,Atacadão,95,3462.26
+2025-08-17,Descafeinado,Mercado Central,194,6505.08
+2025-08-17,Café Torrado,Cafeteria Aroma,13,381.09
+2025-08-18,Descafeinado,Rede Bom Preço,109,4145.85
+2025-08-18,Cápsula Espresso,Rede Bom Preço,30,1449.67
+2025-08-18,Cápsula Espresso,Cafeteria Aroma,77,3606.32
+2025-08-19,Café Moído,Padaria Real,145,3906.79
+2025-08-20,Café Torrado,Padaria Real,56,1326.95
+2025-08-21,Café Torrado,Mercado Central,138,3203.84
+2025-08-21,Cápsula Espresso,Cafeteria Aroma,38,1485.65
+2025-08-21,Café Moído,Cafeteria Aroma,52,1567.6
+2025-08-21,Descafeinado,Padaria Real,59,2019.05
+2025-08-21,Cápsula Espresso,Cafeteria Aroma,190,7508.54
+2025-08-21,Café Moído,Padaria Real,7,232.37
+2025-08-21,Café Moído,Atacadão,98,2970.17
+2025-08-22,Café Torrado,Atacadão,145,4032.25
+2025-08-23,Descafeinado,Cafeteria Aroma,122,3281.02
+2025-08-24,Cápsula Espresso,Rede Bom Preço,110,4968.46
+2025-08-25,Café Moído,Rede Bom Preço,175,5020.52
+2025-08-25,Cápsula Espresso,Atacadão,198,8221.04
+2025-08-26,Café Moído,Atacadão,13,346.21
+2025-08-26,Café Torrado,Atacadão,70,2042.8
+2025-08-29,Cápsula Espresso,Mercado Central,199,8417.31
+2025-08-31,Café Gourmet,Mercado Central,156,7690.46
+2025-08-31,Café Gourmet,Padaria Real,176,9765.46
+2025-08-31,Café Torrado,Rede Bom Preço,61,1758.03
+2025-09-01,Descafeinado,Atacadão,39,1216.42
+2025-09-01,Café Gourmet,Atacadão,193,13111.51
+2025-09-02,Descafeinado,Atacadão,53,1931.48
+2025-09-06,Café Torrado,Cafeteria Aroma,129,3889.24
+2025-09-08,Café Torrado,Cafeteria Aroma,70,1757.91
+2025-09-09,Café Moído,Mercado Central,140,5583.52
+2025-09-11,Descafeinado,Atacadão,51,1765.69
+2025-09-11,Cápsula Espresso,Cafeteria Aroma,31,991.58
+2025-09-11,Descafeinado,Rede Bom Preço,192,7548.44
+2025-09-14,Descafeinado,Padaria Real,113,4410.07
+2025-09-15,Café Gourmet,Rede Bom Preço,174,11089.6
+2025-09-16,Descafeinado,Rede Bom Preço,34,1211.09
+2025-09-16,Descafeinado,Cafeteria Aroma,89,2397.57
+2025-09-16,Cápsula Espresso,Mercado Central,143,6679.05
+2025-09-17,Café Torrado,Cafeteria Aroma,132,3251.44
+2025-09-17,Café Torrado,Mercado Central,127,3699.63
+2025-09-18,Café Torrado,Mercado Central,119,4228.81
+2025-09-19,Café Torrado,Rede Bom Preço,148,4050.67
+2025-09-19,Cápsula Espresso,Padaria Real,184,8035.81
+2025-09-23,Café Torrado,Padaria Real,59,1618.35
+2025-09-23,Cápsula Espresso,Mercado Central,170,8325.27
+2025-09-23,Descafeinado,Mercado Central,127,4361.19
+2025-09-23,Café Torrado,Cafeteria Aroma,135,3889.61
+2025-09-24,Cápsula Espresso,Atacadão,170,5871.86
+2025-09-25,Café Moído,Rede Bom Preço,32,1138.38
+2025-09-27,Descafeinado,Rede Bom Preço,141,5074.83
+2025-09-27,Descafeinado,Cafeteria Aroma,158,5994.01
+2025-09-28,Café Gourmet,Atacadão,105,6612.08
+2025-09-28,Descafeinado,Padaria Real,142,4944.01
+2025-09-30,Café Gourmet,Atacadão,96,5176.07
+2025-09-30,Café Gourmet,Padaria Real,112,5233.28
+2025-09-30,Café Torrado,Mercado Central,128,3450.47
+2025-10-01,Cápsula Espresso,Mercado Central,27,1064.71
+2025-10-02,Café Moído,Cafeteria Aroma,69,1912.67
+2025-10-02,Café Moído,Padaria Real,137,5172.26
+2025-10-02,Café Torrado,Cafeteria Aroma,23,828.13
+2025-10-04,Café Torrado,Padaria Real,35,1013.23
+2025-10-04,Café Moído,Mercado Central,131,3766.91
+2025-10-06,Café Moído,Mercado Central,13,405.87
+2025-10-08,Descafeinado,Mercado Central,40,1480.66
+2025-10-09,Café Gourmet,Mercado Central,19,1064.15
+2025-10-09,Cápsula Espresso,Mercado Central,121,5901.86
+2025-10-09,Café Moído,Cafeteria Aroma,196,5645.02
+2025-10-10,Cápsula Espresso,Cafeteria Aroma,187,9426.56
+2025-10-11,Cápsula Espresso,Padaria Real,128,6464.36
+2025-10-11,Café Gourmet,Mercado Central,113,6433.13
+2025-10-11,Café Moído,Cafeteria Aroma,107,2639.99
+2025-10-12,Cápsula Espresso,Rede Bom Preço,29,1329.76
+2025-10-14,Descafeinado,Padaria Real,87,3131.48
+2025-10-14,Descafeinado,Padaria Real,44,1299.94
+2025-10-15,Café Moído,Atacadão,55,1532.7
+2025-10-15,Café Moído,Cafeteria Aroma,135,3783.42
+2025-10-16,Café Gourmet,Mercado Central,61,3457.37
+2025-10-16,Café Gourmet,Mercado Central,138,8243.19
+2025-10-16,Cápsula Espresso,Padaria Real,169,7550.9
+2025-10-16,Descafeinado,Padaria Real,162,5543.43
+2025-10-17,Descafeinado,Atacadão,35,1165.93
+2025-10-17,Café Torrado,Mercado Central,185,5243.36
+2025-10-19,Café Gourmet,Rede Bom Preço,139,8574.18
+2025-10-19,Cápsula Espresso,Rede Bom Preço,12,745.99
+2025-10-19,Cápsula Espresso,Padaria Real,86,3701.3
+2025-10-19,Café Torrado,Atacadão,9,252.04
+2025-10-19,Descafeinado,Rede Bom Preço,39,1539.96
+2025-10-20,Cápsula Espresso,Mercado Central,179,9299.33
+2025-10-21,Café Gourmet,Cafeteria Aroma,161,7544.87
+2025-10-21,Café Moído,Rede Bom Preço,51,1709.54
+2025-10-22,Cápsula Espresso,Rede Bom Preço,15,521.75
+2025-10-22,Descafeinado,Rede Bom Preço,157,4959.77
+2025-10-22,Café Gourmet,Cafeteria Aroma,81,4587.0
+2025-10-23,Café Torrado,Padaria Real,100,2522.23
+2025-10-23,Café Moído,Cafeteria Aroma,128,3593.53
+2025-10-24,Cápsula Espresso,Mercado Central,113,5120.56
+2025-10-24,Cápsula Espresso,Mercado Central,135,5809.32
+2025-10-25,Café Gourmet,Rede Bom Preço,156,8773.83
+2025-10-25,Café Gourmet,Padaria Real,19,1119.29
+2025-10-25,Cápsula Espresso,Mercado Central,144,5704.07
+2025-10-26,Café Moído,Cafeteria Aroma,124,4004.05
+2025-10-26,Descafeinado,Mercado Central,148,5732.06
+2025-10-26,Café Gourmet,Mercado Central,144,8363.48
+2025-10-27,Café Moído,Mercado Central,66,1878.1
+2025-10-27,Café Torrado,Atacadão,15,399.11
+2025-10-27,Café Gourmet,Cafeteria Aroma,52,2878.54
+2025-10-28,Café Torrado,Mercado Central,62,1789.17
+2025-10-29,Café Moído,Rede Bom Preço,97,2462.04
+2025-10-30,Café Torrado,Padaria Real,121,2444.64
+2025-10-31,Café Gourmet,Rede Bom Preço,120,7658.07
+2025-11-01,Café Gourmet,Rede Bom Preço,129,6875.04
+2025-11-02,Café Gourmet,Mercado Central,131,7543.06
+2025-11-02,Café Torrado,Cafeteria Aroma,192,5167.12
+2025-11-03,Café Torrado,Mercado Central,70,1910.45
+2025-11-05,Cápsula Espresso,Mercado Central,94,3915.46
+2025-11-05,Café Gourmet,Atacadão,92,4352.7
+2025-11-06,Café Torrado,Cafeteria Aroma,44,1127.44
+2025-11-07,Café Torrado,Cafeteria Aroma,184,5064.21
+2025-11-08,Café Gourmet,Rede Bom Preço,170,9372.95
+2025-11-08,Café Torrado,Atacadão,16,386.06
+2025-11-08,Descafeinado,Mercado Central,13,480.74
+2025-11-09,Descafeinado,Rede Bom Preço,185,4701.26
+2025-11-09,Café Moído,Mercado Central,168,5460.55
+2025-11-10,Café Torrado,Cafeteria Aroma,108,3647.72
+2025-11-11,Cápsula Espresso,Padaria Real,180,6580.3
+2025-11-11,Descafeinado,Rede Bom Preço,188,7219.22
+2025-11-11,Descafeinado,Padaria Real,131,4290.57
+2025-11-12,Descafeinado,Rede Bom Preço,24,821.81
+2025-11-13,Café Moído,Cafeteria Aroma,181,5868.73
+2025-11-13,Café Moído,Mercado Central,81,2912.43
+2025-11-13,Café Torrado,Rede Bom Preço,129,3136.37
+2025-11-13,Cápsula Espresso,Padaria Real,171,7161.37
+2025-11-14,Café Gourmet,Cafeteria Aroma,32,1617.25
+2025-11-14,Café Torrado,Cafeteria Aroma,106,3494.86
+2025-11-15,Café Moído,Atacadão,148,4044.98
+2025-11-16,Descafeinado,Rede Bom Preço,22,817.89
+2025-11-17,Café Moído,Atacadão,77,2549.43
+2025-11-17,Café Torrado,Mercado Central,66,1574.17
+2025-11-17,Café Torrado,Cafeteria Aroma,48,1421.02
+2025-11-19,Café Moído,Mercado Central,33,911.52
+2025-11-19,Café Moído,Atacadão,193,7656.24
+2025-11-19,Cápsula Espresso,Rede Bom Preço,134,5941.23
+2025-11-21,Cápsula Espresso,Rede Bom Preço,27,1326.8
+2025-11-21,Café Moído,Cafeteria Aroma,13,433.61
+2025-11-21,Descafeinado,Atacadão,105,2727.82
+2025-11-22,Descafeinado,Cafeteria Aroma,146,5367.89
+2025-11-22,Descafeinado,Padaria Real,6,279.7
+2025-11-23,Café Gourmet,Atacadão,90,5563.73
+2025-11-23,Descafeinado,Cafeteria Aroma,177,6544.47
+2025-11-24,Café Moído,Rede Bom Preço,159,4304.87
+2025-11-24,Cápsula Espresso,Cafeteria Aroma,57,2151.88
+2025-11-24,Café Torrado,Padaria Real,25,549.92
+2025-11-25,Descafeinado,Cafeteria Aroma,106,4008.41
+2025-11-26,Descafeinado,Mercado Central,76,2526.99
+2025-11-26,Café Gourmet,Cafeteria Aroma,169,9565.45
+2025-11-26,Café Gourmet,Rede Bom Preço,171,12026.18
+2025-11-27,Café Moído,Atacadão,161,5851.99
+2025-11-28,Cápsula Espresso,Padaria Real,76,3733.11
+2025-11-28,Descafeinado,Mercado Central,50,1896.41
+2025-11-28,Café Torrado,Mercado Central,89,2652.89
+2025-11-28,Café Moído,Atacadão,182,5199.06
+2025-11-29,Café Moído,Padaria Real,153,5769.88
+2025-11-29,Café Gourmet,Padaria Real,183,8218.46
+2025-12-01,Café Torrado,Mercado Central,101,2790.76
+2025-12-01,Cápsula Espresso,Padaria Real,161,6961.35
+2025-12-02,Café Torrado,Mercado Central,135,4371.3
+2025-12-04,Descafeinado,Rede Bom Preço,115,3712.33
+2025-12-05,Café Torrado,Cafeteria Aroma,78,1737.42
+2025-12-05,Descafeinado,Rede Bom Preço,77,2739.25
+2025-12-05,Cápsula Espresso,Padaria Real,153,7144.49
+2025-12-06,Café Moído,Mercado Central,168,5705.8
+2025-12-06,Cápsula Espresso,Cafeteria Aroma,43,1789.16
+2025-12-07,Café Gourmet,Padaria Real,106,5809.49
+2025-12-07,Café Torrado,Cafeteria Aroma,21,656.7
+2025-12-08,Café Torrado,Mercado Central,132,3924.99
+2025-12-10,Café Gourmet,Atacadão,96,5431.65
+2025-12-10,Descafeinado,Rede Bom Preço,64,2233.61
+2025-12-10,Café Torrado,Padaria Real,135,3374.32
+2025-12-10,Cápsula Espresso,Padaria Real,8,395.9
+2025-12-11,Café Moído,Padaria Real,169,5796.3
+2025-12-12,Café Torrado,Atacadão,159,4900.88
+2025-12-12,Café Gourmet,Atacadão,110,6409.54
+2025-12-13,Café Torrado,Atacadão,119,3384.39
+2025-12-13,Café Moído,Mercado Central,28,661.58
+2025-12-15,Cápsula Espresso,Mercado Central,42,1732.71
+2025-12-15,Descafeinado,Rede Bom Preço,52,2125.87
+2025-12-16,Cápsula Espresso,Padaria Real,23,1086.39
+2025-12-16,Café Gourmet,Atacadão,100,6748.4
+2025-12-16,Descafeinado,Mercado Central,109,3785.67
+2025-12-16,Café Torrado,Cafeteria Aroma,143,3470.14
+2025-12-17,Descafeinado,Rede Bom Preço,160,5398.7
+2025-12-17,Café Moído,Mercado Central,11,374.16
+2025-12-17,Cápsula Espresso,Padaria Real,28,1326.91
+2025-12-19,Cápsula Espresso,Padaria Real,146,6235.11
+2025-12-19,Café Torrado,Mercado Central,57,1833.86
+2025-12-20,Café Moído,Rede Bom Preço,124,3082.42
+2025-12-20,Descafeinado,Cafeteria Aroma,176,6986.09
+2025-12-20,Descafeinado,Atacadão,86,3765.38
+2025-12-21,Café Gourmet,Rede Bom Preço,182,10046.79
+2025-12-21,Café Moído,Atacadão,66,2185.34
+2025-12-21,Descafeinado,Rede Bom Preço,104,4389.3
+2025-12-22,Descafeinado,Padaria Real,7,235.74
+2025-12-23,Café Gourmet,Padaria Real,108,6184.19
+2025-12-23,Café Moído,Atacadão,152,4331.17
+2025-12-24,Café Torrado,Rede Bom Preço,106,2467.86
+2025-12-25,Café Torrado,Rede Bom Preço,189,6487.26
+2025-12-25,Café Torrado,Mercado Central,103,3013.57
+2025-12-28,Café Gourmet,Cafeteria Aroma,147,9321.75
+2025-12-31,Café Torrado,Rede Bom Preço,92,2725.97
+2025-12-31,Café Torrado,Atacadão,28,951.95
+2025-12-31,Descafeinado,Atacadão,26,937.29
+2026-01-01,Café Torrado,Atacadão,10,275.56
+2026-01-01,Café Torrado,Cafeteria Aroma,172,4136.01
+2026-01-01,Café Torrado,Mercado Central,185,6322.12
+2026-01-02,Café Moído,Atacadão,187,6305.57
+2026-01-02,Café Torrado,Rede Bom Preço,9,284.03
+2026-01-02,Café Torrado,Rede Bom Preço,100,2674.05
+2026-01-02,Café Gourmet,Cafeteria Aroma,86,5217.18
+2026-01-03,Descafeinado,Rede Bom Preço,80,3121.42
+2026-01-05,Café Gourmet,Padaria Real,155,8524.67
+2026-01-06,Café Gourmet,Atacadão,45,2829.76
+2026-01-06,Café Torrado,Rede Bom Preço,38,1168.29
+2026-01-07,Café Torrado,Mercado Central,47,1311.58
+2026-01-07,Descafeinado,Rede Bom Preço,91,2846.13
+2026-01-07,Descafeinado,Mercado Central,106,3794.67
+2026-01-07,Café Torrado,Cafeteria Aroma,192,3763.2
+2026-01-08,Café Moído,Atacadão,110,4190.89
+2026-01-09,Café Gourmet,Cafeteria Aroma,186,9603.28
+2026-01-09,Descafeinado,Atacadão,62,2015.96
+2026-01-10,Cápsula Espresso,Cafeteria Aroma,155,6963.58
+2026-01-10,Café Moído,Padaria Real,7,237.29
+2026-01-12,Café Torrado,Cafeteria Aroma,123,3456.78
+2026-01-12,Café Torrado,Mercado Central,110,3499.01
+2026-01-14,Café Moído,Padaria Real,38,1162.95
+2026-01-14,Descafeinado,Atacadão,16,546.72
+2026-01-14,Café Torrado,Mercado Central,123,4052.74
+2026-01-14,Café Moído,Cafeteria Aroma,138,4596.59
+2026-01-14,Cápsula Espresso,Rede Bom Preço,108,4722.46
+2026-01-17,Cápsula Espresso,Padaria Real,141,7680.26
+2026-01-18,Café Moído,Mercado Central,172,5281.2
+2026-01-19,Descafeinado,Rede Bom Preço,69,2484.93
+2026-01-19,Descafeinado,Atacadão,7,220.4
+2026-01-21,Café Torrado,Atacadão,98,3669.02
+2026-01-21,Cápsula Espresso,Rede Bom Preço,105,3986.4
+2026-01-21,Café Torrado,Mercado Central,37,864.77
+2026-01-22,Descafeinado,Atacadão,103,3910.47
+2026-01-22,Café Moído,Rede Bom Preço,192,5376.06
+2026-01-22,Café Torrado,Rede Bom Preço,125,3494.83
+2026-01-22,Cápsula Espresso,Mercado Central,31,1597.98
+2026-01-24,Descafeinado,Padaria Real,45,1434.23
+2026-01-24,Café Moído,Cafeteria Aroma,184,6178.52
+2026-01-25,Café Gourmet,Rede Bom Preço,125,6587.08
+2026-01-25,Cápsula Espresso,Atacadão,151,5973.16
+2026-01-25,Café Moído,Rede Bom Preço,113,3808.58
+2026-01-26,Café Torrado,Rede Bom Preço,139,3229.88
+2026-01-26,Cápsula Espresso,Mercado Central,183,8702.5
+2026-01-27,Café Moído,Mercado Central,153,4689.81
+2026-01-28,Café Moído,Cafeteria Aroma,141,4549.86
+2026-01-29,Café Moído,Mercado Central,25,607.85
+2026-01-29,Café Torrado,Mercado Central,169,4987.71
+2026-01-29,Café Moído,Atacadão,28,859.88
+2026-01-29,Cápsula Espresso,Cafeteria Aroma,167,6759.78
+2026-02-01,Café Moído,Rede Bom Preço,98,3226.94
+2026-02-02,Descafeinado,Mercado Central,71,2574.93
+2026-02-03,Cápsula Espresso,Padaria Real,112,6581.83
+2026-02-03,Café Gourmet,Atacadão,86,5869.09
+2026-02-03,Café Torrado,Rede Bom Preço,63,1632.29
+2026-02-04,Descafeinado,Atacadão,34,1259.8
+2026-02-04,Descafeinado,Rede Bom Preço,158,5520.73
+2026-02-05,Café Gourmet,Cafeteria Aroma,145,10107.29
+2026-02-06,Cápsula Espresso,Atacadão,79,3673.66
+2026-02-06,Café Gourmet,Atacadão,136,8401.6
+2026-02-07,Café Torrado,Rede Bom Preço,39,1116.12
+2026-02-07,Descafeinado,Cafeteria Aroma,30,967.64
+2026-02-08,Descafeinado,Padaria Real,104,3760.2
+2026-02-09,Cápsula Espresso,Atacadão,124,6064.98
+2026-02-09,Café Gourmet,Atacadão,147,8513.64
+2026-02-10,Café Moído,Mercado Central,7,226.25
+2026-02-11,Cápsula Espresso,Atacadão,40,1893.44
+2026-02-11,Café Torrado,Padaria Real,93,2671.88
+2026-02-11,Café Moído,Rede Bom Preço,71,2346.33
+2026-02-12,Café Gourmet,Rede Bom Preço,71,3751.24
+2026-02-13,Descafeinado,Atacadão,95,3516.63
+2026-02-14,Café Moído,Mercado Central,157,6107.71
+2026-02-14,Café Gourmet,Rede Bom Preço,183,9831.99
+2026-02-18,Café Moído,Mercado Central,143,4254.83
+2026-02-18,Cápsula Espresso,Rede Bom Preço,199,9473.03
+2026-02-21,Café Gourmet,Mercado Central,126,7155.26
+2026-02-23,Café Gourmet,Atacadão,168,11842.12
+2026-02-23,Descafeinado,Cafeteria Aroma,55,2006.28
+2026-02-24,Café Moído,Mercado Central,21,706.27
+2026-02-24,Descafeinado,Padaria Real,31,1093.75
+2026-02-24,Cápsula Espresso,Atacadão,98,3087.0
+2026-02-24,Cápsula Espresso,Mercado Central,89,3869.09
+2026-02-27,Descafeinado,Rede Bom Preço,42,1513.54
+2026-02-28,Descafeinado,Cafeteria Aroma,64,2231.27
+2026-03-01,Café Gourmet,Rede Bom Preço,79,5290.44
+2026-03-01,Café Torrado,Rede Bom Preço,186,4590.15
+2026-03-02,Café Gourmet,Atacadão,50,3127.33
+2026-03-02,Café Torrado,Cafeteria Aroma,197,5269.95
+2026-03-02,Cápsula Espresso,Rede Bom Preço,122,6280.76
+2026-03-03,Café Torrado,Cafeteria Aroma,115,3351.46
+2026-03-03,Descafeinado,Cafeteria Aroma,147,5532.58
+2026-03-05,Café Torrado,Padaria Real,108,2480.9
+2026-03-05,Descafeinado,Padaria Real,169,6109.97
+2026-03-05,Café Gourmet,Atacadão,92,5762.82
+2026-03-06,Cápsula Espresso,Rede Bom Preço,150,6813.98
+2026-03-07,Café Torrado,Atacadão,121,2987.47
+2026-03-10,Café Gourmet,Cafeteria Aroma,176,8882.07
+2026-03-11,Descafeinado,Atacadão,142,4407.03
+2026-03-12,Cápsula Espresso,Padaria Real,118,5333.72
+2026-03-14,Café Gourmet,Mercado Central,149,9018.92
+2026-03-14,Café Moído,Atacadão,118,3275.87
+2026-03-14,Café Moído,Cafeteria Aroma,120,3802.4
+2026-03-15,Cápsula Espresso,Rede Bom Preço,170,6804.66
+2026-03-16,Descafeinado,Mercado Central,57,2331.74
+2026-03-17,Descafeinado,Atacadão,199,7319.06
+2026-03-17,Café Torrado,Cafeteria Aroma,83,2783.43
+2026-03-18,Descafeinado,Padaria Real,79,3292.72
+2026-03-19,Descafeinado,Atacadão,128,3754.44
+2026-03-20,Café Gourmet,Mercado Central,199,12497.82
+2026-03-20,Cápsula Espresso,Mercado Central,20,875.24
+2026-03-21,Descafeinado,Cafeteria Aroma,66,2792.61
+2026-03-21,Cápsula Espresso,Rede Bom Preço,89,4395.54
+2026-03-22,Café Gourmet,Padaria Real,156,9322.57
+2026-03-23,Café Torrado,Padaria Real,6,187.41
+2026-03-23,Café Torrado,Atacadão,37,815.34
+2026-03-24,Café Gourmet,Rede Bom Preço,87,6286.56
+2026-03-24,Café Gourmet,Atacadão,38,2404.01
+2026-03-25,Café Torrado,Rede Bom Preço,102,2825.57
+2026-03-26,Cápsula Espresso,Atacadão,134,6772.3
+2026-03-28,Descafeinado,Rede Bom Preço,111,4191.66
+2026-03-28,Café Moído,Padaria Real,18,440.62
+2026-03-28,Café Gourmet,Atacadão,6,408.04
+2026-03-29,Descafeinado,Cafeteria Aroma,33,1252.4
+2026-03-30,Cápsula Espresso,Atacadão,152,7199.11
+2026-03-30,Cápsula Espresso,Mercado Central,103,5140.36
+2026-03-30,Cápsula Espresso,Rede Bom Preço,32,1273.48
+2026-03-30,Cápsula Espresso,Rede Bom Preço,184,8508.01
+2026-03-31,Cápsula Espresso,Rede Bom Preço,147,7058.38
+2026-04-01,Descafeinado,Rede Bom Preço,164,6389.84
+2026-04-01,Cápsula Espresso,Rede Bom Preço,97,4114.05
+2026-04-01,Café Gourmet,Rede Bom Preço,36,2115.47
+2026-04-01,Café Gourmet,Mercado Central,28,1893.27
+2026-04-01,Descafeinado,Rede Bom Preço,160,6539.69
+2026-04-01,Café Gourmet,Atacadão,190,8731.36
+2026-04-03,Café Gourmet,Padaria Real,115,7671.88
+2026-04-03,Café Moído,Rede Bom Preço,50,1449.78
+2026-04-04,Café Moído,Atacadão,188,5721.22
+2026-04-04,Café Torrado,Atacadão,116,3434.65
+2026-04-05,Café Torrado,Atacadão,16,407.52
+2026-04-05,Café Torrado,Rede Bom Preço,92,2209.05
+2026-04-07,Café Moído,Rede Bom Preço,51,1752.66
+2026-04-08,Descafeinado,Padaria Real,157,4556.2
+2026-04-09,Cápsula Espresso,Atacadão,146,7536.81
+2026-04-09,Descafeinado,Mercado Central,170,5998.87
+2026-04-11,Café Gourmet,Mercado Central,28,1867.53
+2026-04-12,Cápsula Espresso,Rede Bom Preço,103,4935.98
+2026-04-12,Descafeinado,Rede Bom Preço,127,4694.41
+2026-04-14,Descafeinado,Rede Bom Preço,47,1734.97
+2026-04-14,Cápsula Espresso,Cafeteria Aroma,181,6527.31
+2026-04-15,Café Gourmet,Mercado Central,150,8990.83
+2026-04-15,Descafeinado,Cafeteria Aroma,128,4779.21
+2026-04-16,Café Gourmet,Cafeteria Aroma,122,6585.6
+2026-04-16,Cápsula Espresso,Cafeteria Aroma,148,7018.12
+2026-04-17,Café Gourmet,Mercado Central,157,10866.5
+2026-04-17,Café Moído,Cafeteria Aroma,104,3769.16
+2026-04-18,Descafeinado,Rede Bom Preço,89,3726.59
+2026-04-19,Café Gourmet,Rede Bom Preço,169,9711.01
+2026-04-20,Cápsula Espresso,Mercado Central,173,8812.6
+2026-04-20,Café Gourmet,Rede Bom Preço,161,8326.78
+2026-04-20,Cápsula Espresso,Atacadão,60,2458.26
+2026-04-20,Café Gourmet,Rede Bom Preço,35,1514.38
+2026-04-22,Café Torrado,Padaria Real,6,144.57
+2026-04-22,Café Moído,Padaria Real,82,2628.57
+2026-04-23,Café Torrado,Padaria Real,85,2556.99
+2026-04-23,Café Torrado,Cafeteria Aroma,108,2876.94
+2026-04-24,Descafeinado,Mercado Central,143,6658.5
+2026-04-24,Descafeinado,Mercado Central,15,547.85
+2026-04-25,Café Torrado,Cafeteria Aroma,168,4788.58
+2026-04-25,Café Gourmet,Cafeteria Aroma,170,9505.91
+2026-04-26,Cápsula Espresso,Cafeteria Aroma,86,3767.12
+2026-04-26,Café Torrado,Cafeteria Aroma,112,3483.85
+2026-04-28,Café Moído,Padaria Real,63,1411.2
+2026-04-28,Cápsula Espresso,Padaria Real,102,5165.88
+2026-04-28,Cápsula Espresso,Padaria Real,117,5122.57
+2026-04-29,Cápsula Espresso,Cafeteria Aroma,35,1389.4
+2026-04-30,Café Moído,Rede Bom Preço,22,733.11
+2026-04-30,Cápsula Espresso,Mercado Central,161,8300.62
+2026-05-01,Café Gourmet,Mercado Central,126,6357.64
+2026-05-01,Cápsula Espresso,Rede Bom Preço,140,5929.75
+2026-05-02,Cápsula Espresso,Atacadão,109,4153.35
+2026-05-04,Café Torrado,Mercado Central,124,3540.49
+2026-05-05,Café Gourmet,Atacadão,50,3343.51
+2026-05-06,Cápsula Espresso,Cafeteria Aroma,32,1350.04
+2026-05-06,Café Torrado,Padaria Real,155,4356.72
+2026-05-07,Café Moído,Cafeteria Aroma,103,3199.53
+2026-05-08,Café Moído,Rede Bom Preço,160,4934.07
+2026-05-10,Café Torrado,Padaria Real,64,1742.05
+2026-05-10,Cápsula Espresso,Rede Bom Preço,170,7653.48
+2026-05-10,Descafeinado,Padaria Real,42,1461.8
+2026-05-12,Cápsula Espresso,Mercado Central,164,7297.37
+2026-05-13,Cápsula Espresso,Rede Bom Preço,129,5273.97
+2026-05-13,Café Torrado,Rede Bom Preço,194,5816.29
+2026-05-14,Café Gourmet,Rede Bom Preço,12,724.05
+2026-05-14,Café Gourmet,Rede Bom Preço,111,7128.83
+2026-05-14,Café Gourmet,Mercado Central,30,1870.52
+2026-05-17,Cápsula Espresso,Mercado Central,30,1102.02
+2026-05-17,Cápsula Espresso,Atacadão,124,5398.09
+2026-05-17,Café Moído,Rede Bom Preço,66,2163.4
+2026-05-18,Café Torrado,Rede Bom Preço,94,2635.81
+2026-05-18,Café Gourmet,Rede Bom Preço,6,326.23
+2026-05-19,Cápsula Espresso,Rede Bom Preço,57,2535.4
+2026-05-19,Cápsula Espresso,Mercado Central,119,5830.53
+2026-05-20,Descafeinado,Atacadão,66,2215.91
+2026-05-20,Café Torrado,Cafeteria Aroma,149,3921.31
+2026-05-20,Café Moído,Mercado Central,85,2337.47
+2026-05-20,Café Torrado,Mercado Central,23,786.8
+2026-05-20,Café Gourmet,Mercado Central,164,9545.23
+2026-05-20,Descafeinado,Rede Bom Preço,103,3784.52
+2026-05-21,Descafeinado,Cafeteria Aroma,76,1987.19
+2026-05-21,Café Gourmet,Mercado Central,155,8388.28
+2026-05-22,Cápsula Espresso,Cafeteria Aroma,148,6596.28
+2026-05-22,Descafeinado,Rede Bom Preço,124,5088.23
+2026-05-22,Café Torrado,Padaria Real,100,3067.1
+2026-05-22,Café Gourmet,Atacadão,92,5570.02
+2026-05-22,Café Gourmet,Atacadão,31,1806.4
+2026-05-22,Descafeinado,Cafeteria Aroma,171,6539.88
+2026-05-22,Descafeinado,Padaria Real,76,2734.48
+2026-05-22,Café Moído,Atacadão,68,1735.86
+2026-05-23,Café Torrado,Mercado Central,190,5885.87
+2026-05-24,Café Torrado,Cafeteria Aroma,15,424.23
+2026-05-25,Café Gourmet,Cafeteria Aroma,148,7124.54
+2026-05-26,Descafeinado,Cafeteria Aroma,92,3886.35
+2026-05-26,Café Moído,Padaria Real,165,6375.49
+2026-05-26,Café Gourmet,Rede Bom Preço,157,8765.35
+2026-05-27,Café Torrado,Cafeteria Aroma,125,3662.84
+2026-05-27,Descafeinado,Cafeteria Aroma,197,7192.72
+2026-05-30,Café Torrado,Padaria Real,105,2145.57
+2026-05-31,Cápsula Espresso,Atacadão,97,4198.48
+2026-06-01,Cápsula Espresso,Rede Bom Preço,94,4711.03
+2026-06-01,Café Torrado,Atacadão,196,5410.55
+2026-06-01,Café Torrado,Atacadão,84,2255.38
+2026-06-01,Cápsula Espresso,Rede Bom Preço,42,2048.26
+2026-06-02,Café Torrado,Mercado Central,57,1659.4
+2026-06-02,Cápsula Espresso,Rede Bom Preço,132,6134.74
+2026-06-02,Café Gourmet,Cafeteria Aroma,12,655.81
+2026-06-02,Descafeinado,Atacadão,66,2365.85
+2026-06-04,Café Moído,Mercado Central,115,3466.25
+2026-06-04,Cápsula Espresso,Cafeteria Aroma,98,4746.24
+2026-06-04,Café Gourmet,Cafeteria Aroma,5,258.92
+2026-06-04,Descafeinado,Mercado Central,21,654.44
+2026-06-04,Cápsula Espresso,Padaria Real,160,8022.57
+2026-06-04,Cápsula Espresso,Atacadão,190,6244.3
+2026-06-05,Cápsula Espresso,Padaria Real,146,6380.44
+2026-06-05,Café Torrado,Cafeteria Aroma,66,2041.05
+2026-06-06,Café Gourmet,Rede Bom Preço,34,2068.98
+2026-06-06,Café Torrado,Mercado Central,75,1848.07
+2026-06-06,Descafeinado,Rede Bom Preço,33,1243.55
+2026-06-07,Café Torrado,Rede Bom Preço,191,6110.18
+2026-06-07,Café Gourmet,Atacadão,95,6032.88
+2026-06-07,Café Moído,Padaria Real,7,234.67
+2026-06-08,Cápsula Espresso,Mercado Central,154,6776.84
+2026-06-09,Descafeinado,Atacadão,155,6855.63
+2026-06-09,Cápsula Espresso,Atacadão,100,3972.98
+2026-06-11,Café Gourmet,Atacadão,23,1147.92
+2026-06-11,Descafeinado,Atacadão,137,5156.47
+2026-06-12,Café Torrado,Cafeteria Aroma,86,3003.34
+2026-06-13,Café Moído,Mercado Central,83,3090.55
+2026-06-13,Café Gourmet,Atacadão,23,1244.96
+2026-06-14,Descafeinado,Padaria Real,131,3948.72
+2026-06-14,Café Moído,Cafeteria Aroma,189,6617.61

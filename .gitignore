@@ -1,0 +1,23 @@
+# Credenciais e segredos — NUNCA versionar
+.env
+credentials.json
+service_account.json
+*.pem
+
+# Configuração real de fontes (use sources.example.yaml como modelo)
+config/sources.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Dados gerados / cache
+data/cache/
+.streamlit/secrets.toml
+
+# Sistema operacional
+.DS_Store

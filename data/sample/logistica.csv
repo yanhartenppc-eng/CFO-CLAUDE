@@ -1,0 +1,281 @@
+data,origem,destino,peso_kg,custo_frete
+2025-06-01,Fábrica SP,Salvador,151.6,353.77
+2025-06-01,Fábrica SP,Recife,134.0,210.83
+2025-06-04,Fábrica SP,Belo Horizonte,532.8,1074.07
+2025-06-04,Fábrica SP,Salvador,1011.5,1486.01
+2025-06-05,Fábrica SP,Belo Horizonte,302.9,497.81
+2025-06-07,Fábrica SP,Recife,263.5,393.88
+2025-06-08,Fábrica SP,Rio de Janeiro,920.5,1400.29
+2025-06-10,Fábrica SP,Curitiba,961.3,1670.81
+2025-06-12,Fábrica SP,Rio de Janeiro,292.9,470.06
+2025-06-12,Fábrica SP,Rio de Janeiro,820.6,1222.3
+2025-06-14,Fábrica SP,Salvador,749.3,970.46
+2025-06-15,Fábrica SP,Curitiba,76.8,311.53
+2025-06-18,Fábrica SP,Salvador,894.3,1674.73
+2025-06-19,Fábrica SP,Recife,965.2,1037.18
+2025-06-21,Fábrica SP,Rio de Janeiro,209.7,386.5
+2025-06-26,Fábrica SP,Curitiba,724.0,1052.89
+2025-06-27,Fábrica SP,Curitiba,1117.0,1499.93
+2025-06-28,Fábrica SP,Rio de Janeiro,1101.8,1277.68
+2025-06-28,Fábrica SP,Salvador,768.0,1141.06
+2025-06-28,Fábrica SP,Rio de Janeiro,590.7,932.74
+2025-06-29,Fábrica SP,Rio de Janeiro,542.0,929.08
+2025-07-01,Fábrica SP,Curitiba,698.7,1218.86
+2025-07-03,Fábrica SP,Curitiba,364.5,666.19
+2025-07-03,Fábrica SP,Salvador,78.5,384.15
+2025-07-05,Fábrica SP,Rio de Janeiro,866.1,1103.58
+2025-07-08,Fábrica SP,Belo Horizonte,1117.0,1887.7
+2025-07-09,Fábrica SP,Salvador,1171.2,1619.31
+2025-07-11,Fábrica SP,Recife,1198.9,1722.93
+2025-07-11,Fábrica SP,Recife,524.2,626.83
+2025-07-12,Fábrica SP,Curitiba,984.8,986.3
+2025-07-14,Fábrica SP,Salvador,336.3,437.67
+2025-07-14,Fábrica SP,Curitiba,450.2,807.5
+2025-07-17,Fábrica SP,Rio de Janeiro,262.1,519.95
+2025-07-18,Fábrica SP,Curitiba,914.0,1390.88
+2025-07-18,Fábrica SP,Salvador,157.2,461.37
+2025-07-18,Fábrica SP,Recife,1060.1,1469.09
+2025-07-20,Fábrica SP,Belo Horizonte,292.9,496.18
+2025-07-21,Fábrica SP,Belo Horizonte,861.3,1181.91
+2025-07-22,Fábrica SP,Curitiba,213.8,600.88
+2025-07-24,Fábrica SP,Rio de Janeiro,242.4,561.62
+2025-07-25,Fábrica SP,Salvador,874.6,1469.84
+2025-07-28,Fábrica SP,Belo Horizonte,545.1,774.15
+2025-07-29,Fábrica SP,Belo Horizonte,437.5,685.9
+2025-07-29,Fábrica SP,Recife,1145.9,1113.87
+2025-07-31,Fábrica SP,Rio de Janeiro,1154.3,1431.75
+2025-08-01,Fábrica SP,Salvador,409.2,791.18
+2025-08-05,Fábrica SP,Salvador,91.4,185.0
+2025-08-06,Fábrica SP,Belo Horizonte,621.7,919.34
+2025-08-07,Fábrica SP,Curitiba,400.6,710.86
+2025-08-09,Fábrica SP,Rio de Janeiro,471.8,782.12
+2025-08-10,Fábrica SP,Salvador,555.8,740.35
+2025-08-11,Fábrica SP,Belo Horizonte,390.7,848.84
+2025-08-11,Fábrica SP,Recife,557.4,998.92
+2025-08-12,Fábrica SP,Rio de Janeiro,1126.0,1079.04
+2025-08-14,Fábrica SP,Belo Horizonte,505.3,706.39
+2025-08-16,Fábrica SP,Belo Horizonte,622.4,1252.2
+2025-08-17,Fábrica SP,Belo Horizonte,1153.0,2024.61
+2025-08-18,Fábrica SP,Belo Horizonte,638.3,947.52
+2025-08-20,Fábrica SP,Recife,892.2,1366.27
+2025-08-20,Fábrica SP,Curitiba,423.5,653.08
+2025-08-21,Fábrica SP,Curitiba,203.5,359.16
+2025-08-21,Fábrica SP,Rio de Janeiro,369.4,572.26
+2025-08-22,Fábrica SP,Salvador,178.2,467.9
+2025-08-23,Fábrica SP,Salvador,444.1,781.87
+2025-08-23,Fábrica SP,Rio de Janeiro,369.9,799.84
+2025-08-26,Fábrica SP,Salvador,1145.1,1145.55
+2025-08-29,Fábrica SP,Recife,1030.0,1146.43
+2025-08-29,Fábrica SP,Belo Horizonte,964.3,1131.29
+2025-08-29,Fábrica SP,Curitiba,426.0,798.78
+2025-09-01,Fábrica SP,Curitiba,147.7,340.43
+2025-09-02,Fábrica SP,Rio de Janeiro,394.3,419.42
+2025-09-04,Fábrica SP,Belo Horizonte,639.4,727.98
+2025-09-04,Fábrica SP,Curitiba,568.3,882.67
+2025-09-09,Fábrica SP,Salvador,646.5,775.95
+2025-09-12,Fábrica SP,Curitiba,288.5,673.2
+2025-09-12,Fábrica SP,Salvador,809.5,1023.2
+2025-09-13,Fábrica SP,Belo Horizonte,1122.9,1248.52
+2025-09-13,Fábrica SP,Belo Horizonte,406.0,767.51
+2025-09-14,Fábrica SP,Curitiba,992.9,1317.92
+2025-09-16,Fábrica SP,Salvador,350.9,654.32
+2025-09-16,Fábrica SP,Belo Horizonte,510.1,1018.88
+2025-09-17,Fábrica SP,Curitiba,1118.3,1576.64
+2025-09-22,Fábrica SP,Rio de Janeiro,156.1,311.14
+2025-09-23,Fábrica SP,Recife,757.4,990.8
+2025-09-24,Fábrica SP,Salvador,527.6,674.98
+2025-09-24,Fábrica SP,Curitiba,875.1,1155.76
+2025-09-25,Fábrica SP,Recife,967.9,1087.29
+2025-09-29,Fábrica SP,Belo Horizonte,784.0,1157.95
+2025-10-01,Fábrica SP,Rio de Janeiro,763.1,1008.2
+2025-10-01,Fábrica SP,Curitiba,420.3,833.36
+2025-10-01,Fábrica SP,Recife,1184.9,1130.21
+2025-10-02,Fábrica SP,Rio de Janeiro,447.9,650.13
+2025-10-04,Fábrica SP,Curitiba,1045.2,1520.56
+2025-10-04,Fábrica SP,Rio de Janeiro,744.4,1035.36
+2025-10-07,Fábrica SP,Rio de Janeiro,143.7,398.78
+2025-10-08,Fábrica SP,Curitiba,661.1,1094.19
+2025-10-10,Fábrica SP,Curitiba,958.5,1167.23
+2025-10-14,Fábrica SP,Recife,337.7,648.07
+2025-10-17,Fábrica SP,Rio de Janeiro,676.6,1152.43
+2025-10-17,Fábrica SP,Curitiba,422.7,587.9
+2025-10-17,Fábrica SP,Recife,73.2,334.03
+2025-10-18,Fábrica SP,Recife,615.0,1005.5
+2025-10-18,Fábrica SP,Belo Horizonte,445.3,622.94
+2025-10-18,Fábrica SP,Recife,343.3,521.33
+2025-10-25,Fábrica SP,Salvador,447.7,864.27
+2025-10-29,Fábrica SP,Belo Horizonte,990.5,1332.16
+2025-10-30,Fábrica SP,Recife,487.0,933.26
+2025-10-30,Fábrica SP,Salvador,974.9,1369.89
+2025-11-01,Fábrica SP,Recife,634.6,796.15
+2025-11-04,Fábrica SP,Recife,463.9,823.77
+2025-11-04,Fábrica SP,Curitiba,226.1,386.47
+2025-11-05,Fábrica SP,Recife,1065.8,1218.13
+2025-11-05,Fábrica SP,Belo Horizonte,267.3,492.24
+2025-11-07,Fábrica SP,Curitiba,1092.9,1119.39
+2025-11-09,Fábrica SP,Belo Horizonte,764.1,1364.53
+2025-11-11,Fábrica SP,Belo Horizonte,531.4,659.67
+2025-11-11,Fábrica SP,Recife,94.7,302.88
+2025-11-13,Fábrica SP,Salvador,537.6,906.21
+2025-11-14,Fábrica SP,Curitiba,231.1,461.55
+2025-11-17,Fábrica SP,Rio de Janeiro,1113.3,1789.56
+2025-11-17,Fábrica SP,Belo Horizonte,300.5,470.72
+2025-11-20,Fábrica SP,Curitiba,553.2,904.45
+2025-11-22,Fábrica SP,Rio de Janeiro,326.5,435.7
+2025-11-22,Fábrica SP,Curitiba,197.9,291.57
+2025-11-23,Fábrica SP,Salvador,445.4,712.58
+2025-11-25,Fábrica SP,Curitiba,1170.6,1638.78
+2025-11-27,Fábrica SP,Salvador,336.0,610.31
+2025-11-28,Fábrica SP,Salvador,812.8,1404.06
+2025-11-28,Fábrica SP,Recife,269.5,503.69
+2025-11-28,Fábrica SP,Salvador,239.8,516.78
+2025-11-29,Fábrica SP,Salvador,494.3,814.89
+2025-11-30,Fábrica SP,Belo Horizonte,992.7,1498.98
+2025-12-03,Fábrica SP,Curitiba,545.5,742.01
+2025-12-05,Fábrica SP,Salvador,153.7,303.58
+2025-12-06,Fábrica SP,Recife,834.9,1558.7
+2025-12-08,Fábrica SP,Rio de Janeiro,969.3,1032.61
+2025-12-08,Fábrica SP,Curitiba,945.1,1339.11
+2025-12-09,Fábrica SP,Salvador,1156.2,1663.25
+2025-12-10,Fábrica SP,Rio de Janeiro,818.8,1296.84
+2025-12-10,Fábrica SP,Recife,597.3,755.75
+2025-12-12,Fábrica SP,Recife,407.7,638.47
+2025-12-13,Fábrica SP,Recife,898.5,1197.87
+2025-12-14,Fábrica SP,Rio de Janeiro,1155.4,1829.46
+2025-12-17,Fábrica SP,Belo Horizonte,1057.9,1563.1
+2025-12-20,Fábrica SP,Rio de Janeiro,1111.4,1568.55
+2025-12-23,Fábrica SP,Salvador,427.0,704.18
+2025-12-24,Fábrica SP,Recife,544.5,860.91
+2025-12-25,Fábrica SP,Curitiba,796.5,871.21
+2025-12-26,Fábrica SP,Recife,643.2,1250.64
+2025-12-27,Fábrica SP,Belo Horizonte,1026.8,1341.09
+2025-12-27,Fábrica SP,Belo Horizonte,889.8,948.68
+2025-12-28,Fábrica SP,Rio de Janeiro,696.7,849.91
+2025-12-29,Fábrica SP,Curitiba,651.6,900.39
+2025-12-29,Fábrica SP,Curitiba,554.9,1138.07
+2026-01-01,Fábrica SP,Recife,197.1,540.28
+2026-01-05,Fábrica SP,Belo Horizonte,796.2,1339.96
+2026-01-08,Fábrica SP,Curitiba,343.0,484.96
+2026-01-10,Fábrica SP,Recife,369.9,525.43
+2026-01-11,Fábrica SP,Belo Horizonte,498.8,645.35
+2026-01-11,Fábrica SP,Salvador,158.7,276.37
+2026-01-19,Fábrica SP,Recife,642.2,855.41
+2026-01-21,Fábrica SP,Recife,673.9,842.08
+2026-01-23,Fábrica SP,Belo Horizonte,679.1,879.32
+2026-01-23,Fábrica SP,Salvador,1046.9,1732.66
+2026-01-23,Fábrica SP,Belo Horizonte,862.2,1259.48
+2026-01-27,Fábrica SP,Curitiba,226.5,304.31
+2026-01-28,Fábrica SP,Salvador,1063.4,1189.52
+2026-01-29,Fábrica SP,Recife,860.6,1322.0
+2026-01-30,Fábrica SP,Curitiba,596.5,797.27
+2026-01-31,Fábrica SP,Recife,763.1,1103.18
+2026-01-31,Fábrica SP,Curitiba,82.5,220.58
+2026-01-31,Fábrica SP,Salvador,383.9,702.0
+2026-02-01,Fábrica SP,Curitiba,488.6,702.95
+2026-02-01,Fábrica SP,Curitiba,140.0,304.27
+2026-02-02,Fábrica SP,Recife,271.2,673.36
+2026-02-02,Fábrica SP,Rio de Janeiro,667.1,885.79
+2026-02-03,Fábrica SP,Belo Horizonte,1141.6,1556.84
+2026-02-04,Fábrica SP,Rio de Janeiro,1028.7,1739.43
+2026-02-07,Fábrica SP,Belo Horizonte,451.4,884.08
+2026-02-07,Fábrica SP,Rio de Janeiro,1017.1,1635.98
+2026-02-09,Fábrica SP,Rio de Janeiro,1126.7,1237.68
+2026-02-11,Fábrica SP,Rio de Janeiro,361.4,641.69
+2026-02-12,Fábrica SP,Recife,117.2,263.16
+2026-02-12,Fábrica SP,Salvador,676.7,874.41
+2026-02-12,Fábrica SP,Belo Horizonte,869.8,1567.41
+2026-02-12,Fábrica SP,Salvador,972.1,1398.6
+2026-02-13,Fábrica SP,Curitiba,838.7,1408.93
+2026-02-14,Fábrica SP,Belo Horizonte,1191.1,1287.28
+2026-02-14,Fábrica SP,Curitiba,371.8,605.34
+2026-02-15,Fábrica SP,Belo Horizonte,637.4,1127.12
+2026-02-15,Fábrica SP,Belo Horizonte,1186.4,1630.33
+2026-02-18,Fábrica SP,Rio de Janeiro,636.7,1037.39
+2026-02-21,Fábrica SP,Rio de Janeiro,698.4,697.26
+2026-02-22,Fábrica SP,Salvador,716.0,807.21
+2026-02-23,Fábrica SP,Curitiba,254.9,562.4
+2026-02-23,Fábrica SP,Rio de Janeiro,280.3,645.26
+2026-02-23,Fábrica SP,Recife,694.1,1113.98
+2026-02-23,Fábrica SP,Salvador,860.1,973.72
+2026-02-28,Fábrica SP,Belo Horizonte,187.9,383.41
+2026-03-02,Fábrica SP,Rio de Janeiro,583.2,932.12
+2026-03-03,Fábrica SP,Recife,584.3,606.09
+2026-03-03,Fábrica SP,Recife,1047.7,1958.86
+2026-03-03,Fábrica SP,Curitiba,832.8,1125.66
+2026-03-05,Fábrica SP,Belo Horizonte,800.5,1292.73
+2026-03-06,Fábrica SP,Curitiba,431.0,593.74
+2026-03-06,Fábrica SP,Belo Horizonte,104.5,277.59
+2026-03-11,Fábrica SP,Belo Horizonte,346.0,578.29
+2026-03-11,Fábrica SP,Salvador,811.4,1151.98
+2026-03-11,Fábrica SP,Recife,85.7,273.28
+2026-03-13,Fábrica SP,Belo Horizonte,707.2,1372.48
+2026-03-14,Fábrica SP,Curitiba,981.8,1056.74
+2026-03-14,Fábrica SP,Rio de Janeiro,304.8,459.87
+2026-03-15,Fábrica SP,Belo Horizonte,959.3,915.12
+2026-03-18,Fábrica SP,Curitiba,914.7,1053.8
+2026-03-20,Fábrica SP,Curitiba,1130.9,1866.23
+2026-03-20,Fábrica SP,Belo Horizonte,1125.9,1963.6
+2026-03-20,Fábrica SP,Rio de Janeiro,1124.9,1349.19
+2026-03-21,Fábrica SP,Curitiba,710.2,1040.69
+2026-03-23,Fábrica SP,Curitiba,111.3,348.46
+2026-03-27,Fábrica SP,Curitiba,831.4,1183.33
+2026-03-28,Fábrica SP,Curitiba,933.8,1162.29
+2026-03-29,Fábrica SP,Salvador,712.2,874.3
+2026-04-04,Fábrica SP,Recife,95.2,275.89
+2026-04-06,Fábrica SP,Belo Horizonte,653.5,825.54
+2026-04-09,Fábrica SP,Belo Horizonte,702.9,761.57
+2026-04-10,Fábrica SP,Belo Horizonte,287.6,492.38
+2026-04-13,Fábrica SP,Rio de Janeiro,120.8,231.1
+2026-04-16,Fábrica SP,Rio de Janeiro,774.0,1210.79
+2026-04-16,Fábrica SP,Belo Horizonte,917.5,1241.25
+2026-04-19,Fábrica SP,Belo Horizonte,669.1,964.41
+2026-04-19,Fábrica SP,Salvador,638.0,830.86
+2026-04-19,Fábrica SP,Curitiba,816.0,1189.41
+2026-04-20,Fábrica SP,Rio de Janeiro,95.9,389.53
+2026-04-20,Fábrica SP,Rio de Janeiro,120.0,362.61
+2026-04-21,Fábrica SP,Curitiba,1096.4,1252.12
+2026-04-22,Fábrica SP,Recife,546.1,650.7
+2026-04-22,Fábrica SP,Curitiba,476.2,623.98
+2026-04-23,Fábrica SP,Curitiba,246.7,485.15
+2026-04-23,Fábrica SP,Rio de Janeiro,752.4,1266.38
+2026-04-24,Fábrica SP,Curitiba,775.2,1347.62
+2026-04-25,Fábrica SP,Rio de Janeiro,740.3,791.07
+2026-04-25,Fábrica SP,Rio de Janeiro,709.6,1191.97
+2026-04-25,Fábrica SP,Rio de Janeiro,73.0,229.94
+2026-04-27,Fábrica SP,Salvador,375.8,689.76
+2026-04-27,Fábrica SP,Rio de Janeiro,595.7,962.73
+2026-04-28,Fábrica SP,Curitiba,375.4,696.77
+2026-04-29,Fábrica SP,Recife,310.1,525.03
+2026-04-30,Fábrica SP,Belo Horizonte,67.9,207.8
+2026-04-30,Fábrica SP,Rio de Janeiro,539.6,916.39
+2026-05-02,Fábrica SP,Curitiba,838.4,1185.79
+2026-05-06,Fábrica SP,Curitiba,284.2,628.07
+2026-05-08,Fábrica SP,Curitiba,480.5,856.07
+2026-05-13,Fábrica SP,Belo Horizonte,525.8,939.04
+2026-05-14,Fábrica SP,Belo Horizonte,499.6,716.79
+2026-05-15,Fábrica SP,Curitiba,208.2,400.09
+2026-05-16,Fábrica SP,Salvador,883.4,1236.35
+2026-05-17,Fábrica SP,Recife,659.9,1076.86
+2026-05-17,Fábrica SP,Belo Horizonte,590.5,803.96
+2026-05-17,Fábrica SP,Rio de Janeiro,801.1,1133.6
+2026-05-19,Fábrica SP,Rio de Janeiro,837.0,1086.17
+2026-05-23,Fábrica SP,Curitiba,214.9,469.29
+2026-05-23,Fábrica SP,Curitiba,587.1,751.48
+2026-05-26,Fábrica SP,Salvador,771.9,1174.74
+2026-05-31,Fábrica SP,Salvador,1002.9,956.42
+2026-05-31,Fábrica SP,Curitiba,330.7,656.53
+2026-06-03,Fábrica SP,Recife,922.1,1235.06
+2026-06-04,Fábrica SP,Rio de Janeiro,789.1,1379.43
+2026-06-05,Fábrica SP,Rio de Janeiro,52.2,341.99
+2026-06-06,Fábrica SP,Salvador,610.1,813.67
+2026-06-07,Fábrica SP,Salvador,321.7,735.35
+2026-06-08,Fábrica SP,Curitiba,537.1,612.15
+2026-06-08,Fábrica SP,Salvador,881.4,1610.2
+2026-06-08,Fábrica SP,Salvador,353.1,493.56
+2026-06-08,Fábrica SP,Belo Horizonte,147.6,372.88
+2026-06-09,Fábrica SP,Recife,852.9,1068.94
+2026-06-10,Fábrica SP,Salvador,827.3,898.99
+2026-06-12,Fábrica SP,Salvador,1035.0,1388.13
+2026-06-12,Fábrica SP,Recife,921.7,1221.18
+2026-06-13,Fábrica SP,Salvador,1007.2,906.4
+2026-06-15,Fábrica SP,Recife,1156.1,1923.41

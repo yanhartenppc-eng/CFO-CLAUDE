@@ -1,0 +1,56 @@
+# =============================================================================
+# Configuração das fontes de dados (planilhas).
+#
+# Copie este arquivo para "config/sources.yaml" e ajuste com os dados reais:
+#   cp config/sources.example.yaml config/sources.yaml
+#
+# Cada domínio aponta para uma planilha do Google Sheets. Você pode usar:
+#   - uma planilha por domínio (spreadsheet_id diferente em cada), ou
+#   - a mesma planilha com abas (worksheet) diferentes.
+#
+# O "spreadsheet_id" é a parte da URL entre /d/ e /edit:
+#   https://docs.google.com/spreadsheets/d/ESTE_TRECHO_AQUI/edit
+#
+# "columns" é OPCIONAL: mapeia o nome da coluna NA PLANILHA -> nome interno.
+# Se as colunas da planilha já tiverem os nomes internos, pode omitir.
+# =============================================================================
+
+domains:
+  vendas:
+    spreadsheet_id: "COLOQUE_O_ID_DA_PLANILHA_DE_VENDAS"
+    worksheet: "Vendas"
+    columns:
+      data: "Data"
+      produto: "Produto"
+      cliente: "Cliente"
+      quantidade: "Quantidade"
+      valor_total: "Valor Total"
+
+  compras:
+    spreadsheet_id: "COLOQUE_O_ID_DA_PLANILHA_DE_COMPRAS"
+    worksheet: "Compras"
+    columns:
+      data: "Data"
+      insumo: "Insumo"
+      fornecedor: "Fornecedor"
+      quantidade: "Quantidade"
+      valor_total: "Valor Total"
+
+  producao:
+    spreadsheet_id: "COLOQUE_O_ID_DA_PLANILHA_DE_PRODUCAO"
+    worksheet: "Producao"
+    columns:
+      data: "Data"
+      produto: "Produto"
+      quantidade: "Quantidade Produzida"
+      custo_total: "Custo de Producao"
+
+  logistica:
+    spreadsheet_id: "COLOQUE_O_ID_DA_PLANILHA_DE_LOGISTICA"
+    worksheet: "Logistica"
+    columns:
+      data: "Data"
+      origem: "Origem"
+      destino: "Destino"
+      peso_kg: "Peso (kg)"
+      custo_frete: "Custo do Frete"

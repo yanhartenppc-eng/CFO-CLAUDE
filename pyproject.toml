@@ -1,0 +1,9 @@
+[project]
+name = "cfo-claude"
+version = "0.1.0"
+description = "Consolidação de planilhas operacionais em indicadores financeiros (visão CFO)."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,351 @@
+data,insumo,fornecedor,quantidade,valor_total
+2025-06-01,Embalagem,Fazenda Sul,374,7893.84
+2025-06-03,Embalagem,PackPlus,113,483.98
+2025-06-04,Filtro,EmbalaTudo,162,581.63
+2025-06-04,Cápsula Vazia,PackPlus,87,1654.04
+2025-06-05,Etiqueta,AgroGrãos,287,2161.36
+2025-06-06,Etiqueta,PackPlus,439,4393.81
+2025-06-10,Cápsula Vazia,Insumos MG,381,3217.65
+2025-06-10,Filtro,AgroGrãos,161,3231.13
+2025-06-11,Filtro,EmbalaTudo,280,5150.81
+2025-06-13,Filtro,EmbalaTudo,148,952.15
+2025-06-14,Cápsula Vazia,AgroGrãos,323,6552.43
+2025-06-15,Etiqueta,AgroGrãos,77,845.79
+2025-06-16,Filtro,EmbalaTudo,118,1484.11
+2025-06-18,Grãos Verdes,EmbalaTudo,168,1142.99
+2025-06-18,Etiqueta,PackPlus,495,4766.03
+2025-06-19,Cápsula Vazia,AgroGrãos,185,2620.54
+2025-06-20,Etiqueta,EmbalaTudo,50,893.68
+2025-06-20,Grãos Verdes,PackPlus,432,1650.38
+2025-06-20,Cápsula Vazia,AgroGrãos,478,2276.68
+2025-06-21,Cápsula Vazia,Insumos MG,436,1973.02
+2025-06-22,Filtro,PackPlus,60,1198.87
+2025-06-22,Grãos Verdes,AgroGrãos,82,933.2
+2025-06-22,Grãos Verdes,Fazenda Sul,403,5601.37
+2025-06-23,Cápsula Vazia,EmbalaTudo,296,3848.81
+2025-06-23,Cápsula Vazia,PackPlus,301,2751.76
+2025-06-23,Grãos Verdes,PackPlus,152,1907.74
+2025-06-24,Cápsula Vazia,PackPlus,97,561.45
+2025-06-26,Grãos Verdes,Insumos MG,59,281.56
+2025-06-26,Grãos Verdes,Fazenda Sul,467,7175.5
+2025-06-27,Grãos Verdes,EmbalaTudo,392,6790.08
+2025-06-27,Etiqueta,AgroGrãos,59,480.05
+2025-06-27,Embalagem,PackPlus,423,6687.51
+2025-06-28,Etiqueta,PackPlus,337,6470.34
+2025-06-29,Etiqueta,Insumos MG,338,1994.58
+2025-07-04,Etiqueta,EmbalaTudo,320,5140.21
+2025-07-05,Embalagem,AgroGrãos,321,2915.66
+2025-07-07,Cápsula Vazia,Fazenda Sul,79,300.73
+2025-07-08,Filtro,EmbalaTudo,164,2369.11
+2025-07-08,Embalagem,Insumos MG,214,3087.18
+2025-07-08,Cápsula Vazia,AgroGrãos,413,4298.46
+2025-07-09,Cápsula Vazia,AgroGrãos,399,1706.11
+2025-07-10,Filtro,AgroGrãos,284,1061.1
+2025-07-11,Etiqueta,Insumos MG,152,2784.88
+2025-07-11,Etiqueta,Fazenda Sul,203,2002.53
+2025-07-11,Cápsula Vazia,AgroGrãos,412,8120.04
+2025-07-11,Filtro,PackPlus,85,604.27
+2025-07-13,Embalagem,EmbalaTudo,119,1017.92
+2025-07-13,Cápsula Vazia,Fazenda Sul,292,2456.11
+2025-07-14,Cápsula Vazia,PackPlus,356,3718.39
+2025-07-16,Etiqueta,EmbalaTudo,361,3617.89
+2025-07-18,Cápsula Vazia,Fazenda Sul,129,2345.9
+2025-07-18,Cápsula Vazia,PackPlus,493,3004.48
+2025-07-21,Cápsula Vazia,EmbalaTudo,390,4908.68
+2025-07-23,Cápsula Vazia,Fazenda Sul,129,2274.49
+2025-07-25,Filtro,PackPlus,55,297.26
+2025-07-27,Filtro,AgroGrãos,153,722.67
+2025-07-28,Cápsula Vazia,AgroGrãos,147,1879.77
+2025-07-28,Embalagem,PackPlus,179,1171.23
+2025-07-29,Filtro,EmbalaTudo,54,621.87
+2025-07-31,Grãos Verdes,Fazenda Sul,346,6401.73
+2025-08-01,Embalagem,Insumos MG,371,6212.47
+2025-08-04,Cápsula Vazia,Insumos MG,295,1284.33
+2025-08-07,Etiqueta,AgroGrãos,387,6122.9
+2025-08-09,Embalagem,PackPlus,130,1123.27
+2025-08-11,Embalagem,EmbalaTudo,366,3178.12
+2025-08-11,Embalagem,AgroGrãos,266,1374.25
+2025-08-12,Embalagem,AgroGrãos,106,2006.01
+2025-08-12,Etiqueta,Fazenda Sul,493,10778.63
+2025-08-12,Filtro,AgroGrãos,317,5879.18
+2025-08-13,Etiqueta,PackPlus,132,2223.03
+2025-08-13,Cápsula Vazia,EmbalaTudo,393,4969.82
+2025-08-14,Embalagem,PackPlus,289,5066.28
+2025-08-14,Embalagem,PackPlus,151,2768.12
+2025-08-15,Embalagem,AgroGrãos,219,2257.67
+2025-08-15,Grãos Verdes,AgroGrãos,345,6651.72
+2025-08-16,Cápsula Vazia,AgroGrãos,376,4787.46
+2025-08-17,Embalagem,PackPlus,128,1063.39
+2025-08-20,Grãos Verdes,EmbalaTudo,475,5959.28
+2025-08-20,Embalagem,Fazenda Sul,379,4241.72
+2025-08-24,Embalagem,Fazenda Sul,482,1575.35
+2025-08-24,Grãos Verdes,Fazenda Sul,69,286.49
+2025-08-25,Filtro,EmbalaTudo,80,1547.73
+2025-08-29,Embalagem,PackPlus,297,1096.58
+2025-08-29,Cápsula Vazia,PackPlus,391,8076.34
+2025-08-29,Cápsula Vazia,EmbalaTudo,266,959.95
+2025-08-30,Grãos Verdes,EmbalaTudo,150,1962.56
+2025-09-02,Grãos Verdes,AgroGrãos,277,1846.45
+2025-09-04,Embalagem,PackPlus,235,935.94
+2025-09-06,Filtro,EmbalaTudo,247,4074.72
+2025-09-08,Filtro,PackPlus,283,3095.21
+2025-09-09,Filtro,PackPlus,306,1164.2
+2025-09-09,Cápsula Vazia,PackPlus,230,2667.46
+2025-09-09,Grãos Verdes,Insumos MG,186,3025.86
+2025-09-11,Grãos Verdes,Fazenda Sul,53,516.7
+2025-09-12,Etiqueta,Fazenda Sul,414,6384.24
+2025-09-14,Embalagem,AgroGrãos,146,623.8
+2025-09-17,Filtro,Fazenda Sul,300,978.53
+2025-09-17,Grãos Verdes,PackPlus,211,4431.5
+2025-09-18,Filtro,Insumos MG,274,3529.49
+2025-09-19,Grãos Verdes,EmbalaTudo,340,7107.93
+2025-09-21,Embalagem,Fazenda Sul,112,1472.15
+2025-09-21,Cápsula Vazia,PackPlus,337,5365.26
+2025-09-22,Grãos Verdes,AgroGrãos,233,2150.72
+2025-09-23,Embalagem,Insumos MG,499,1946.14
+2025-09-25,Grãos Verdes,EmbalaTudo,338,4063.66
+2025-09-25,Grãos Verdes,Insumos MG,350,6018.29
+2025-10-01,Etiqueta,EmbalaTudo,411,8805.95
+2025-10-02,Embalagem,Fazenda Sul,258,2439.39
+2025-10-03,Cápsula Vazia,Insumos MG,196,2374.77
+2025-10-04,Grãos Verdes,AgroGrãos,387,1346.33
+2025-10-04,Etiqueta,EmbalaTudo,329,1840.08
+2025-10-04,Grãos Verdes,Insumos MG,283,3313.69
+2025-10-06,Embalagem,EmbalaTudo,99,1645.21
+2025-10-07,Embalagem,Insumos MG,420,7419.45
+2025-10-07,Cápsula Vazia,Insumos MG,481,2527.59
+2025-10-07,Grãos Verdes,Insumos MG,432,6618.05
+2025-10-09,Filtro,EmbalaTudo,230,4623.4
+2025-10-10,Grãos Verdes,EmbalaTudo,380,7439.68
+2025-10-11,Grãos Verdes,PackPlus,485,10556.17
+2025-10-11,Cápsula Vazia,PackPlus,75,1317.8
+2025-10-15,Grãos Verdes,Fazenda Sul,141,1748.03
+2025-10-17,Embalagem,Fazenda Sul,391,3147.7
+2025-10-18,Cápsula Vazia,Insumos MG,466,10134.35
+2025-10-18,Embalagem,Fazenda Sul,473,4441.2
+2025-10-19,Grãos Verdes,Insumos MG,289,1189.42
+2025-10-20,Etiqueta,Insumos MG,486,9485.69
+2025-10-21,Embalagem,EmbalaTudo,442,7637.26
+2025-10-23,Grãos Verdes,PackPlus,453,7565.0
+2025-10-23,Cápsula Vazia,AgroGrãos,123,981.05
+2025-10-24,Cápsula Vazia,AgroGrãos,326,5337.2
+2025-10-24,Cápsula Vazia,Fazenda Sul,154,2669.87
+2025-10-27,Etiqueta,PackPlus,97,859.49
+2025-10-27,Grãos Verdes,PackPlus,86,705.56
+2025-10-27,Embalagem,Insumos MG,463,5956.11
+2025-10-29,Etiqueta,AgroGrãos,158,2616.19
+2025-10-30,Embalagem,PackPlus,362,3619.47
+2025-10-31,Grãos Verdes,PackPlus,241,822.97
+2025-10-31,Cápsula Vazia,PackPlus,378,1417.86
+2025-11-01,Embalagem,EmbalaTudo,264,3012.36
+2025-11-04,Embalagem,PackPlus,201,1609.11
+2025-11-06,Grãos Verdes,Fazenda Sul,134,2372.45
+2025-11-07,Embalagem,PackPlus,166,2673.51
+2025-11-07,Embalagem,Insumos MG,119,1593.74
+2025-11-09,Etiqueta,AgroGrãos,272,1377.59
+2025-11-10,Grãos Verdes,Insumos MG,137,1254.11
+2025-11-13,Embalagem,Fazenda Sul,376,8104.31
+2025-11-14,Etiqueta,Insumos MG,297,6136.73
+2025-11-17,Cápsula Vazia,EmbalaTudo,466,6599.9
+2025-11-19,Embalagem,PackPlus,271,5238.72
+2025-11-23,Embalagem,PackPlus,331,6292.45
+2025-11-23,Etiqueta,PackPlus,467,2630.63
+2025-11-25,Etiqueta,EmbalaTudo,253,1993.06
+2025-11-25,Cápsula Vazia,Fazenda Sul,336,1699.06
+2025-11-26,Cápsula Vazia,AgroGrãos,281,4123.21
+2025-11-29,Embalagem,EmbalaTudo,244,835.24
+2025-11-30,Cápsula Vazia,Insumos MG,478,9944.3
+2025-12-01,Embalagem,Insumos MG,464,7722.44
+2025-12-03,Etiqueta,Insumos MG,482,5054.91
+2025-12-03,Filtro,Fazenda Sul,250,2813.16
+2025-12-06,Etiqueta,PackPlus,284,3529.97
+2025-12-07,Embalagem,AgroGrãos,243,2181.42
+2025-12-07,Filtro,EmbalaTudo,128,575.5
+2025-12-07,Embalagem,AgroGrãos,413,5930.38
+2025-12-08,Etiqueta,EmbalaTudo,252,2565.09
+2025-12-09,Cápsula Vazia,EmbalaTudo,486,9237.23
+2025-12-09,Filtro,AgroGrãos,252,2391.29
+2025-12-14,Grãos Verdes,Fazenda Sul,482,4057.15
+2025-12-15,Etiqueta,Insumos MG,58,646.87
+2025-12-16,Filtro,PackPlus,125,413.55
+2025-12-16,Etiqueta,PackPlus,190,2324.62
+2025-12-18,Etiqueta,AgroGrãos,299,6545.44
+2025-12-18,Filtro,Fazenda Sul,370,5717.88
+2025-12-18,Embalagem,Insumos MG,309,3149.88
+2025-12-20,Filtro,AgroGrãos,158,1968.99
+2025-12-20,Embalagem,PackPlus,413,2824.99
+2025-12-22,Filtro,EmbalaTudo,432,8225.79
+2025-12-22,Etiqueta,PackPlus,240,5238.09
+2025-12-22,Grãos Verdes,EmbalaTudo,339,2241.08
+2025-12-22,Cápsula Vazia,Insumos MG,319,4974.99
+2025-12-24,Cápsula Vazia,AgroGrãos,234,2544.22
+2025-12-26,Cápsula Vazia,Insumos MG,464,4686.7
+2025-12-27,Filtro,EmbalaTudo,486,4455.76
+2025-12-28,Embalagem,EmbalaTudo,439,7560.36
+2025-12-28,Filtro,Fazenda Sul,457,6001.21
+2025-12-29,Embalagem,Fazenda Sul,396,8616.54
+2025-12-29,Cápsula Vazia,Insumos MG,336,3466.91
+2025-12-31,Filtro,EmbalaTudo,220,1178.06
+2026-01-02,Grãos Verdes,EmbalaTudo,156,914.37
+2026-01-03,Embalagem,Fazenda Sul,207,1806.41
+2026-01-04,Cápsula Vazia,PackPlus,272,1777.12
+2026-01-04,Filtro,PackPlus,275,1868.93
+2026-01-04,Cápsula Vazia,Insumos MG,114,1088.9
+2026-01-05,Etiqueta,Fazenda Sul,120,950.15
+2026-01-08,Cápsula Vazia,AgroGrãos,211,1050.54
+2026-01-09,Embalagem,AgroGrãos,82,1529.66
+2026-01-09,Filtro,AgroGrãos,150,1747.75
+2026-01-10,Cápsula Vazia,AgroGrãos,130,809.85
+2026-01-11,Cápsula Vazia,PackPlus,129,1233.53
+2026-01-12,Cápsula Vazia,Fazenda Sul,160,2113.0
+2026-01-12,Embalagem,Fazenda Sul,436,3079.37
+2026-01-12,Filtro,PackPlus,236,3519.25
+2026-01-13,Etiqueta,EmbalaTudo,409,5991.47
+2026-01-13,Cápsula Vazia,EmbalaTudo,424,2325.34
+2026-01-14,Filtro,PackPlus,345,2757.19
+2026-01-15,Etiqueta,Fazenda Sul,275,5899.18
+2026-01-17,Filtro,EmbalaTudo,324,2531.36
+2026-01-18,Filtro,Fazenda Sul,382,6286.0
+2026-01-19,Grãos Verdes,Insumos MG,311,1984.28
+2026-01-23,Etiqueta,Fazenda Sul,97,1990.91
+2026-01-24,Embalagem,Fazenda Sul,247,2864.35
+2026-01-25,Grãos Verdes,EmbalaTudo,377,3653.24
+2026-01-27,Etiqueta,EmbalaTudo,119,1493.18
+2026-01-30,Embalagem,Fazenda Sul,370,7645.31
+2026-01-31,Embalagem,PackPlus,328,3331.81
+2026-01-31,Embalagem,PackPlus,108,1394.56
+2026-02-02,Embalagem,EmbalaTudo,295,3528.54
+2026-02-04,Etiqueta,PackPlus,430,2012.25
+2026-02-05,Filtro,Insumos MG,70,851.56
+2026-02-06,Embalagem,Insumos MG,139,968.86
+2026-02-08,Filtro,Insumos MG,380,6826.15
+2026-02-08,Filtro,PackPlus,456,6429.18
+2026-02-11,Grãos Verdes,PackPlus,356,1847.12
+2026-02-13,Embalagem,AgroGrãos,486,10645.92
+2026-02-14,Filtro,Insumos MG,263,5167.71
+2026-02-15,Filtro,PackPlus,258,2183.19
+2026-02-15,Embalagem,AgroGrãos,105,1169.64
+2026-02-15,Filtro,AgroGrãos,198,4087.12
+2026-02-16,Filtro,EmbalaTudo,64,1321.86
+2026-02-18,Filtro,PackPlus,431,4781.28
+2026-02-18,Cápsula Vazia,PackPlus,66,529.78
+2026-02-18,Filtro,EmbalaTudo,138,1091.94
+2026-02-19,Embalagem,Insumos MG,432,4975.26
+2026-02-20,Filtro,EmbalaTudo,227,4899.31
+2026-02-20,Embalagem,EmbalaTudo,451,9644.3
+2026-02-21,Embalagem,EmbalaTudo,66,794.03
+2026-02-24,Cápsula Vazia,PackPlus,481,5914.39
+2026-02-28,Etiqueta,Fazenda Sul,249,3423.75
+2026-02-28,Grãos Verdes,PackPlus,94,340.21
+2026-03-01,Filtro,PackPlus,208,970.83
+2026-03-02,Etiqueta,Fazenda Sul,468,8461.34
+2026-03-03,Embalagem,Insumos MG,328,3765.9
+2026-03-03,Filtro,EmbalaTudo,311,3444.93
+2026-03-04,Cápsula Vazia,AgroGrãos,305,3110.54
+2026-03-04,Embalagem,Insumos MG,262,2453.86
+2026-03-06,Etiqueta,PackPlus,150,1175.47
+2026-03-07,Grãos Verdes,Fazenda Sul,350,2909.58
+2026-03-11,Filtro,Fazenda Sul,60,861.91
+2026-03-11,Embalagem,PackPlus,235,2218.67
+2026-03-12,Filtro,AgroGrãos,287,3404.88
+2026-03-13,Embalagem,EmbalaTudo,451,2191.76
+2026-03-14,Cápsula Vazia,Insumos MG,194,727.82
+2026-03-15,Cápsula Vazia,AgroGrãos,383,8424.29
+2026-03-15,Embalagem,EmbalaTudo,117,1604.47
+2026-03-15,Grãos Verdes,Fazenda Sul,322,2540.6
+2026-03-15,Grãos Verdes,Insumos MG,469,4460.36
+2026-03-17,Etiqueta,PackPlus,312,2010.87
+2026-03-17,Etiqueta,EmbalaTudo,100,1763.36
+2026-03-18,Etiqueta,AgroGrãos,188,1031.65
+2026-03-18,Grãos Verdes,EmbalaTudo,146,3159.31
+2026-03-18,Filtro,Insumos MG,173,1425.96
+2026-03-19,Embalagem,PackPlus,200,3075.07
+2026-03-21,Etiqueta,EmbalaTudo,316,1995.92
+2026-03-21,Embalagem,AgroGrãos,237,1132.4
+2026-03-23,Cápsula Vazia,PackPlus,334,5477.66
+2026-03-24,Etiqueta,Fazenda Sul,315,4418.92
+2026-03-25,Grãos Verdes,Fazenda Sul,279,3816.21
+2026-03-28,Embalagem,PackPlus,58,520.82
+2026-03-29,Etiqueta,AgroGrãos,171,3526.99
+2026-03-30,Etiqueta,PackPlus,260,2006.57
+2026-03-31,Etiqueta,AgroGrãos,196,1910.63
+2026-04-01,Cápsula Vazia,PackPlus,337,6697.05
+2026-04-02,Embalagem,EmbalaTudo,307,5378.64
+2026-04-03,Embalagem,Insumos MG,162,1790.01
+2026-04-03,Cápsula Vazia,Insumos MG,302,1094.26
+2026-04-06,Embalagem,AgroGrãos,326,2143.12
+2026-04-08,Filtro,AgroGrãos,216,4333.88
+2026-04-11,Filtro,PackPlus,488,5589.46
+2026-04-11,Grãos Verdes,Fazenda Sul,250,1471.06
+2026-04-11,Etiqueta,EmbalaTudo,254,1712.53
+2026-04-12,Etiqueta,EmbalaTudo,380,7776.95
+2026-04-12,Filtro,Insumos MG,92,1012.4
+2026-04-14,Embalagem,Fazenda Sul,287,1633.36
+2026-04-14,Etiqueta,Insumos MG,266,1830.83
+2026-04-15,Embalagem,Fazenda Sul,442,8839.93
+2026-04-15,Cápsula Vazia,Fazenda Sul,359,3902.1
+2026-04-15,Embalagem,AgroGrãos,246,5254.03
+2026-04-17,Etiqueta,Insumos MG,149,1406.75
+2026-04-17,Etiqueta,PackPlus,195,729.42
+2026-04-18,Etiqueta,EmbalaTudo,476,5075.21
+2026-04-18,Etiqueta,Fazenda Sul,96,885.92
+2026-04-19,Embalagem,Insumos MG,374,5186.28
+2026-04-19,Etiqueta,Fazenda Sul,499,9607.76
+2026-04-20,Filtro,PackPlus,397,2369.91
+2026-04-20,Cápsula Vazia,Insumos MG,489,7564.03
+2026-04-21,Cápsula Vazia,PackPlus,282,3642.21
+2026-04-22,Embalagem,EmbalaTudo,472,4456.36
+2026-04-24,Filtro,Insumos MG,271,5370.34
+2026-04-25,Etiqueta,AgroGrãos,140,1808.47
+2026-04-25,Cápsula Vazia,PackPlus,180,3773.32
+2026-04-28,Etiqueta,PackPlus,355,1670.24
+2026-04-28,Filtro,AgroGrãos,457,9447.11
+2026-04-28,Etiqueta,EmbalaTudo,92,1793.68
+2026-04-28,Filtro,Fazenda Sul,96,2020.53
+2026-05-01,Cápsula Vazia,Fazenda Sul,222,2409.76
+2026-05-01,Etiqueta,Insumos MG,264,4939.04
+2026-05-02,Filtro,EmbalaTudo,279,4847.22
+2026-05-03,Grãos Verdes,Fazenda Sul,396,6935.16
+2026-05-03,Etiqueta,PackPlus,485,5662.08
+2026-05-04,Filtro,Insumos MG,104,588.22
+2026-05-04,Filtro,EmbalaTudo,315,4119.69
+2026-05-05,Filtro,AgroGrãos,353,3419.39
+2026-05-06,Grãos Verdes,Fazenda Sul,296,2239.16
+2026-05-08,Cápsula Vazia,PackPlus,308,3182.41
+2026-05-09,Cápsula Vazia,AgroGrãos,74,594.89
+2026-05-09,Filtro,Fazenda Sul,368,5372.77
+2026-05-12,Cápsula Vazia,AgroGrãos,287,3610.51
+2026-05-15,Grãos Verdes,Fazenda Sul,493,9867.19
+2026-05-16,Embalagem,Insumos MG,369,5540.44
+2026-05-16,Grãos Verdes,PackPlus,138,2063.1
+2026-05-17,Filtro,EmbalaTudo,262,4417.43
+2026-05-17,Grãos Verdes,EmbalaTudo,332,5946.03
+2026-05-17,Grãos Verdes,AgroGrãos,348,7471.33
+2026-05-19,Filtro,AgroGrãos,465,4864.81
+2026-05-20,Embalagem,Insumos MG,192,700.69
+2026-05-21,Grãos Verdes,PackPlus,200,3475.27
+2026-05-21,Embalagem,AgroGrãos,375,7885.73
+2026-05-23,Grãos Verdes,PackPlus,433,2928.91
+2026-05-24,Cápsula Vazia,AgroGrãos,220,4781.6
+2026-05-25,Filtro,PackPlus,405,5494.88
+2026-05-25,Filtro,AgroGrãos,457,6688.81
+2026-05-26,Grãos Verdes,Fazenda Sul,314,1540.31
+2026-05-26,Cápsula Vazia,EmbalaTudo,294,3206.68
+2026-05-27,Cápsula Vazia,EmbalaTudo,293,5587.01
+2026-05-28,Cápsula Vazia,Insumos MG,474,8303.27
+2026-05-30,Cápsula Vazia,AgroGrãos,54,307.8
+2026-05-31,Cápsula Vazia,AgroGrãos,83,734.13
+2026-06-01,Embalagem,EmbalaTudo,87,902.62
+2026-06-03,Filtro,Insumos MG,211,1753.46
+2026-06-03,Etiqueta,AgroGrãos,285,881.3
+2026-06-05,Etiqueta,Fazenda Sul,472,6855.38
+2026-06-06,Embalagem,Insumos MG,107,1402.2
+2026-06-07,Grãos Verdes,Fazenda Sul,70,335.05
+2026-06-07,Etiqueta,Fazenda Sul,493,2362.7
+2026-06-10,Embalagem,Insumos MG,136,2653.63
+2026-06-11,Etiqueta,Fazenda Sul,497,3979.0
+2026-06-11,Grãos Verdes,Fazenda Sul,131,1870.26
+2026-06-12,Filtro,Insumos MG,467,5270.84
+2026-06-12,Embalagem,Insumos MG,468,2434.57
+2026-06-12,Grãos Verdes,AgroGrãos,186,3869.03
+2026-06-15,Filtro,Insumos MG,141,580.66

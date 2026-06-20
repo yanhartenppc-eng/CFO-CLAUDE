@@ -1,0 +1,321 @@
+data,produto,quantidade,custo_total
+2025-06-01,Descafeinado,200,2967.37
+2025-06-01,Cápsula Espresso,93,2138.74
+2025-06-01,Café Moído,357,4364.1
+2025-06-01,Café Gourmet,68,1941.05
+2025-06-03,Descafeinado,114,1668.49
+2025-06-03,Cápsula Espresso,57,757.64
+2025-06-04,Café Moído,390,10821.26
+2025-06-05,Café Torrado,265,6904.98
+2025-06-08,Café Moído,292,3700.1
+2025-06-08,Cápsula Espresso,148,3064.08
+2025-06-09,Café Moído,184,3689.74
+2025-06-11,Cápsula Espresso,275,4242.58
+2025-06-12,Descafeinado,102,2121.76
+2025-06-12,Café Torrado,119,2070.44
+2025-06-13,Café Moído,67,1274.67
+2025-06-13,Descafeinado,256,3921.3
+2025-06-14,Café Torrado,392,6270.1
+2025-06-14,Descafeinado,373,5247.0
+2025-06-15,Descafeinado,27,695.66
+2025-06-15,Café Moído,117,2003.93
+2025-06-16,Cápsula Espresso,58,1489.36
+2025-06-18,Café Torrado,366,9740.6
+2025-06-19,Café Moído,249,5854.21
+2025-06-21,Cápsula Espresso,355,8099.14
+2025-06-22,Café Gourmet,112,2710.87
+2025-06-25,Café Torrado,269,3422.56
+2025-06-25,Cápsula Espresso,290,6987.76
+2025-06-27,Café Gourmet,399,10367.75
+2025-06-27,Café Gourmet,209,3035.36
+2025-06-29,Café Torrado,216,2606.06
+2025-06-29,Cápsula Espresso,112,2204.42
+2025-06-30,Cápsula Espresso,353,4508.95
+2025-06-30,Café Moído,252,6670.95
+2025-07-01,Café Torrado,197,3495.79
+2025-07-03,Café Moído,143,2218.01
+2025-07-05,Café Moído,303,7799.65
+2025-07-09,Café Moído,284,3767.03
+2025-07-09,Cápsula Espresso,62,1645.54
+2025-07-10,Café Gourmet,59,1041.63
+2025-07-12,Descafeinado,344,4736.78
+2025-07-12,Cápsula Espresso,396,5990.68
+2025-07-15,Café Gourmet,193,3635.14
+2025-07-18,Café Gourmet,198,3965.66
+2025-07-20,Café Moído,125,2414.63
+2025-07-21,Café Torrado,98,2908.65
+2025-07-22,Descafeinado,61,1686.26
+2025-07-23,Descafeinado,287,4841.97
+2025-07-23,Café Gourmet,186,2800.96
+2025-07-23,Cápsula Espresso,267,3513.78
+2025-07-25,Café Moído,169,3951.9
+2025-07-27,Café Gourmet,372,5768.63
+2025-07-28,Cápsula Espresso,94,1233.87
+2025-07-29,Descafeinado,127,3185.95
+2025-07-31,Descafeinado,375,8254.47
+2025-08-02,Café Torrado,251,6449.99
+2025-08-05,Café Moído,344,7171.78
+2025-08-06,Descafeinado,224,4686.0
+2025-08-07,Café Gourmet,93,1567.81
+2025-08-08,Café Torrado,55,1582.48
+2025-08-11,Café Torrado,388,6571.33
+2025-08-12,Café Gourmet,218,4855.55
+2025-08-15,Café Gourmet,170,2118.03
+2025-08-15,Café Moído,278,6103.28
+2025-08-16,Cápsula Espresso,370,10936.19
+2025-08-17,Café Moído,164,2946.51
+2025-08-19,Café Moído,50,862.7
+2025-08-23,Café Moído,269,3574.52
+2025-08-27,Cápsula Espresso,312,4996.57
+2025-08-28,Café Moído,199,2662.52
+2025-08-31,Café Moído,216,3884.28
+2025-09-02,Café Moído,64,990.34
+2025-09-03,Café Torrado,367,10535.94
+2025-09-04,Cápsula Espresso,243,4463.78
+2025-09-06,Cápsula Espresso,86,1509.94
+2025-09-08,Café Gourmet,80,1103.9
+2025-09-09,Café Moído,322,5490.29
+2025-09-11,Descafeinado,235,3494.66
+2025-09-12,Café Gourmet,69,1147.6
+2025-09-13,Descafeinado,139,2773.64
+2025-09-16,Café Torrado,79,1466.57
+2025-09-16,Café Gourmet,255,5341.14
+2025-09-17,Descafeinado,165,2745.33
+2025-09-18,Descafeinado,250,4524.13
+2025-09-20,Café Gourmet,118,1632.19
+2025-09-20,Cápsula Espresso,306,8994.36
+2025-09-21,Café Moído,233,2995.1
+2025-09-21,Cápsula Espresso,93,1907.09
+2025-09-22,Café Moído,273,3748.68
+2025-09-22,Descafeinado,354,8342.17
+2025-09-23,Café Gourmet,228,5369.37
+2025-09-25,Café Moído,222,6407.88
+2025-09-26,Café Gourmet,80,1973.93
+2025-09-28,Cápsula Espresso,228,4417.41
+2025-09-28,Café Gourmet,75,917.54
+2025-09-29,Cápsula Espresso,81,1286.3
+2025-10-01,Descafeinado,24,629.56
+2025-10-03,Café Torrado,238,3559.66
+2025-10-03,Descafeinado,114,2906.0
+2025-10-03,Descafeinado,79,1448.12
+2025-10-04,Cápsula Espresso,105,2594.53
+2025-10-04,Cápsula Espresso,104,2617.61
+2025-10-04,Descafeinado,207,6075.92
+2025-10-06,Café Torrado,226,5348.45
+2025-10-08,Café Gourmet,263,3281.35
+2025-10-08,Café Gourmet,241,3944.72
+2025-10-09,Café Gourmet,104,3002.09
+2025-10-10,Descafeinado,55,1251.8
+2025-10-10,Café Moído,272,3658.35
+2025-10-11,Café Gourmet,302,7408.09
+2025-10-13,Descafeinado,302,8321.11
+2025-10-14,Café Gourmet,102,2910.67
+2025-10-17,Café Moído,245,3553.01
+2025-10-17,Café Gourmet,226,3998.61
+2025-10-19,Café Torrado,176,4008.14
+2025-10-19,Café Gourmet,220,5993.62
+2025-10-20,Descafeinado,288,8156.89
+2025-10-21,Cápsula Espresso,349,8200.51
+2025-10-25,Café Torrado,292,6011.55
+2025-10-25,Cápsula Espresso,245,6564.02
+2025-10-26,Café Moído,386,8764.41
+2025-10-27,Descafeinado,143,2659.85
+2025-10-28,Café Moído,33,762.96
+2025-10-29,Café Gourmet,351,5935.78
+2025-10-30,Café Moído,171,4279.12
+2025-10-31,Café Gourmet,84,1095.23
+2025-11-03,Cápsula Espresso,228,3518.74
+2025-11-04,Café Gourmet,117,1791.07
+2025-11-05,Café Moído,169,2917.29
+2025-11-06,Cápsula Espresso,185,3389.99
+2025-11-09,Café Gourmet,53,1157.66
+2025-11-10,Café Moído,266,5050.0
+2025-11-11,Café Torrado,70,1747.78
+2025-11-12,Café Torrado,199,2711.0
+2025-11-13,Café Torrado,300,6862.32
+2025-11-14,Café Torrado,370,7445.65
+2025-11-14,Café Torrado,320,5705.24
+2025-11-15,Cápsula Espresso,68,1229.09
+2025-11-15,Café Moído,143,3235.21
+2025-11-15,Café Torrado,351,5305.17
+2025-11-16,Café Moído,335,6909.71
+2025-11-16,Café Gourmet,219,5392.41
+2025-11-17,Descafeinado,332,7955.89
+2025-11-18,Cápsula Espresso,198,4690.44
+2025-11-19,Café Gourmet,253,5610.45
+2025-11-19,Café Torrado,337,9258.82
+2025-11-20,Café Torrado,256,5217.02
+2025-11-25,Café Gourmet,367,5026.48
+2025-11-27,Café Moído,335,4279.14
+2025-11-27,Café Moído,371,9064.14
+2025-11-29,Cápsula Espresso,125,3212.3
+2025-11-30,Café Torrado,172,4071.6
+2025-12-01,Cápsula Espresso,136,2110.39
+2025-12-01,Descafeinado,374,9267.22
+2025-12-06,Descafeinado,65,1319.35
+2025-12-07,Descafeinado,305,7708.66
+2025-12-07,Café Gourmet,336,7099.75
+2025-12-07,Descafeinado,65,854.49
+2025-12-09,Café Gourmet,177,2974.45
+2025-12-09,Café Gourmet,372,5168.8
+2025-12-10,Descafeinado,158,2425.38
+2025-12-10,Café Gourmet,394,6183.7
+2025-12-12,Café Moído,233,3393.94
+2025-12-14,Descafeinado,279,3352.14
+2025-12-14,Café Torrado,203,4906.17
+2025-12-16,Café Torrado,174,4144.0
+2025-12-16,Descafeinado,81,2424.19
+2025-12-17,Café Gourmet,358,8391.43
+2025-12-17,Descafeinado,350,10276.86
+2025-12-18,Descafeinado,355,5968.04
+2025-12-18,Café Gourmet,230,4318.87
+2025-12-18,Descafeinado,178,2595.13
+2025-12-19,Cápsula Espresso,190,5020.61
+2025-12-22,Descafeinado,292,7261.64
+2025-12-23,Café Moído,367,10774.61
+2025-12-25,Cápsula Espresso,46,591.22
+2025-12-26,Cápsula Espresso,387,6746.29
+2025-12-27,Cápsula Espresso,137,2323.72
+2025-12-28,Cápsula Espresso,233,5431.83
+2025-12-29,Café Moído,315,8097.75
+2025-12-29,Café Moído,398,9367.73
+2025-12-30,Café Moído,267,7520.99
+2025-12-31,Descafeinado,78,1152.64
+2025-12-31,Café Gourmet,273,6452.54
+2025-12-31,Café Torrado,303,7555.73
+2025-12-31,Café Gourmet,124,3466.8
+2025-12-31,Descafeinado,147,2053.7
+2026-01-01,Descafeinado,65,1070.95
+2026-01-01,Cápsula Espresso,57,1459.96
+2026-01-01,Café Torrado,145,3783.21
+2026-01-03,Descafeinado,302,5473.0
+2026-01-04,Descafeinado,352,9601.82
+2026-01-09,Café Torrado,228,3739.33
+2026-01-09,Café Gourmet,175,3512.64
+2026-01-10,Café Moído,131,1773.74
+2026-01-11,Descafeinado,231,3827.68
+2026-01-12,Café Moído,278,7078.5
+2026-01-13,Cápsula Espresso,367,6747.82
+2026-01-13,Café Moído,145,2715.94
+2026-01-18,Café Moído,285,6520.1
+2026-01-19,Café Gourmet,168,4795.32
+2026-01-21,Cápsula Espresso,308,4050.66
+2026-01-21,Cápsula Espresso,319,4910.71
+2026-01-22,Descafeinado,142,4225.73
+2026-01-22,Descafeinado,43,1258.79
+2026-01-28,Cápsula Espresso,172,4546.7
+2026-01-30,Cápsula Espresso,116,2567.47
+2026-02-02,Café Torrado,377,10059.77
+2026-02-02,Café Torrado,77,1553.49
+2026-02-02,Cápsula Espresso,289,7853.59
+2026-02-06,Cápsula Espresso,329,6858.74
+2026-02-06,Café Gourmet,173,4928.61
+2026-02-06,Café Gourmet,245,6979.68
+2026-02-08,Cápsula Espresso,182,4676.51
+2026-02-09,Café Gourmet,20,462.24
+2026-02-11,Cápsula Espresso,67,1530.51
+2026-02-13,Cápsula Espresso,221,5096.9
+2026-02-13,Descafeinado,67,1151.71
+2026-02-13,Café Moído,244,7027.44
+2026-02-14,Café Torrado,141,2807.07
+2026-02-16,Cápsula Espresso,266,4085.88
+2026-02-17,Descafeinado,145,2214.87
+2026-02-17,Café Moído,38,744.0
+2026-02-18,Café Gourmet,27,664.16
+2026-02-18,Café Gourmet,198,3641.95
+2026-02-18,Café Gourmet,33,824.49
+2026-02-19,Café Torrado,29,356.49
+2026-02-21,Cápsula Espresso,76,1133.86
+2026-02-21,Descafeinado,177,2574.15
+2026-02-21,Café Torrado,52,681.92
+2026-02-21,Café Moído,338,4738.16
+2026-02-23,Café Torrado,245,7096.47
+2026-02-27,Café Gourmet,367,10908.17
+2026-02-28,Café Torrado,380,11017.96
+2026-03-02,Café Moído,150,2695.72
+2026-03-03,Café Moído,298,6009.19
+2026-03-04,Cápsula Espresso,373,5107.78
+2026-03-05,Cápsula Espresso,116,3273.51
+2026-03-05,Cápsula Espresso,93,1497.8
+2026-03-09,Café Moído,193,4198.0
+2026-03-11,Café Moído,62,1353.4
+2026-03-12,Descafeinado,114,1932.24
+2026-03-12,Café Gourmet,314,7157.05
+2026-03-12,Café Moído,322,6279.22
+2026-03-13,Café Gourmet,45,692.91
+2026-03-15,Café Moído,127,2708.84
+2026-03-16,Cápsula Espresso,54,673.47
+2026-03-17,Café Moído,269,4828.77
+2026-03-22,Café Gourmet,373,11091.74
+2026-03-25,Café Gourmet,331,9211.6
+2026-03-26,Café Moído,52,1289.27
+2026-03-27,Café Torrado,215,2800.25
+2026-03-28,Café Moído,146,3372.53
+2026-03-28,Café Moído,125,1678.46
+2026-03-28,Descafeinado,352,4866.69
+2026-03-29,Café Torrado,98,2622.15
+2026-03-29,Cápsula Espresso,111,3233.18
+2026-03-29,Cápsula Espresso,73,920.16
+2026-03-30,Cápsula Espresso,175,4588.2
+2026-04-03,Cápsula Espresso,333,6593.64
+2026-04-05,Descafeinado,244,6698.24
+2026-04-05,Café Moído,95,1690.76
+2026-04-07,Café Moído,84,2084.12
+2026-04-07,Café Torrado,289,6102.67
+2026-04-07,Café Moído,249,5378.51
+2026-04-09,Café Moído,89,2596.48
+2026-04-09,Café Moído,352,7740.54
+2026-04-11,Descafeinado,268,4917.64
+2026-04-11,Café Gourmet,340,6393.29
+2026-04-14,Cápsula Espresso,22,384.12
+2026-04-15,Descafeinado,113,1876.58
+2026-04-20,Café Torrado,24,662.55
+2026-04-20,Descafeinado,332,9625.03
+2026-04-20,Cápsula Espresso,315,4102.16
+2026-04-21,Café Torrado,109,2337.4
+2026-04-21,Cápsula Espresso,254,6062.38
+2026-04-22,Café Moído,309,7644.12
+2026-04-24,Café Gourmet,394,4758.95
+2026-04-24,Cápsula Espresso,67,986.91
+2026-04-25,Cápsula Espresso,137,3821.01
+2026-04-25,Café Torrado,145,2076.37
+2026-04-26,Café Torrado,236,3315.88
+2026-04-26,Cápsula Espresso,373,10875.81
+2026-04-28,Café Torrado,224,2796.28
+2026-04-29,Cápsula Espresso,200,2845.63
+2026-04-30,Descafeinado,42,1059.72
+2026-04-30,Cápsula Espresso,323,7093.65
+2026-05-01,Cápsula Espresso,252,6078.22
+2026-05-01,Descafeinado,117,2830.13
+2026-05-02,Café Gourmet,133,2146.87
+2026-05-02,Descafeinado,302,7405.02
+2026-05-05,Cápsula Espresso,305,3687.37
+2026-05-06,Café Torrado,26,744.56
+2026-05-06,Café Torrado,75,1721.89
+2026-05-09,Café Moído,171,4770.26
+2026-05-09,Café Moído,91,2603.45
+2026-05-09,Café Torrado,289,4877.33
+2026-05-10,Café Gourmet,126,3778.66
+2026-05-11,Café Torrado,276,7420.58
+2026-05-12,Café Moído,99,2219.83
+2026-05-14,Cápsula Espresso,97,2648.56
+2026-05-17,Descafeinado,76,2224.43
+2026-05-18,Café Gourmet,383,9062.47
+2026-05-19,Café Gourmet,78,1903.21
+2026-05-21,Descafeinado,392,8140.15
+2026-05-22,Descafeinado,74,1017.93
+2026-05-23,Café Moído,397,5711.18
+2026-05-23,Descafeinado,245,4065.37
+2026-05-23,Café Moído,268,7901.84
+2026-05-25,Descafeinado,41,1016.84
+2026-05-29,Café Moído,179,2417.24
+2026-05-30,Descafeinado,205,4061.59
+2026-06-02,Cápsula Espresso,133,3840.87
+2026-06-03,Café Torrado,251,5196.31
+2026-06-04,Descafeinado,153,3270.2
+2026-06-06,Café Moído,222,3987.68
+2026-06-10,Descafeinado,76,2166.02
+2026-06-12,Café Gourmet,212,3862.57
+2026-06-12,Cápsula Espresso,281,3854.3
+2026-06-13,Descafeinado,140,2464.28
+2026-06-15,Descafeinado,239,4210.67
